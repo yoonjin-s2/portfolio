@@ -3,31 +3,24 @@
   if (!header) return;
 
   let previousY = Math.max(0, window.scrollY);
-  let direction = 0;
-  let distance = 0;
   let ticking = false;
+
+  const revealHeader = () => header.classList.remove("is-hidden");
+  const hideHeader = () => header.classList.add("is-hidden");
 
   const updateHeader = () => {
     const currentY = Math.max(0, window.scrollY);
     const delta = currentY - previousY;
     const atTop = currentY < 24;
-    const nextDirection = Math.sign(delta);
-
-    if (nextDirection && nextDirection !== direction) {
-      direction = nextDirection;
-      distance = 0;
-    }
-
-    distance += Math.abs(delta);
 
     header.classList.toggle("is-at-top", atTop);
 
     if (atTop) {
-      header.classList.remove("is-hidden");
-    } else if (direction > 0 && distance >= 10 && currentY > 96) {
-      header.classList.add("is-hidden");
-    } else if (direction < 0 && distance >= 4) {
-      header.classList.remove("is-hidden");
+      revealHeader();
+    } else if (delta < 0) {
+      revealHeader();
+    } else if (delta > 0 && currentY > 96) {
+      hideHeader();
     }
 
     previousY = currentY;
@@ -38,6 +31,10 @@
     if (ticking) return;
     ticking = true;
     window.requestAnimationFrame(updateHeader);
+  }, { passive: true });
+
+  window.addEventListener("wheel", (event) => {
+    if (window.scrollY > 24 && event.deltaY < 0) revealHeader();
   }, { passive: true });
 
   updateHeader();
