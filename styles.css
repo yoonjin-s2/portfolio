@@ -91,11 +91,6 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .lugg-hero-bg::after { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, rgba(217,217,217,.2) 68.75%, rgba(217,217,217,.5) 70.833%, transparent 81.771%); content: ""; }
 .lugg-hero-product-frame { position: absolute; top: 24px; left: -10px; width: 1429px; height: 888px; overflow: hidden; }
 .lugg-hero-product { position: absolute; inset: 0; width: 1429px; height: 888px; max-width: none; object-fit: cover; }
-.lugg-header { position: absolute; z-index: 5; top: 50px; left: 120px; width: 1200px; font-size: 20px; font-weight: 300; line-height: normal; }
-.lugg-header nav { position: absolute; top: 0; left: 1002px; width: 198px; }
-.lugg-header nav a { position: absolute; top: 0; white-space: nowrap; }
-.lugg-header nav a:first-child { left: 0; }
-.lugg-header nav a:last-child { left: 127px; }
 .lugg-title { position: absolute; top: 231px; left: 120px; width: 532px; height: 103px; margin: 0; }
 .lugg-title img { width: 532px; height: 103px; max-width: none; object-fit: cover; }
 .lugg-rule { position: absolute; top: 663px; left: 120px; width: 43px; height: 1px; max-width: none; }
@@ -261,12 +256,12 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .meal-hero { position: absolute; top: 0; left: 0; width: 1440px; height: 900px; overflow: hidden; background: #a20032; color: #fff; }
 .meal-hero-art { position: absolute; z-index: 1; top: 0; right: 0; width: 774px; height: 900px; overflow: hidden; }
 .meal-hero-art > img { width: 774px; height: 900px; max-width: none; object-fit: cover; object-position: 69% 50%; }
-.meal-header { position: fixed; z-index: 100; top: 0; right: 0; left: 0; display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 max(32px, calc(50% - 600px)); border-bottom: 1px solid rgba(255,255,255,.5); background: rgba(255,255,255,.38); box-shadow: 0 8px 28px rgba(18,18,18,.055), inset 0 -1px 0 rgba(0,0,0,.025); color: #000; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 20px; font-weight: 300; line-height: 24px; white-space: nowrap; -webkit-backdrop-filter: saturate(140%) blur(12px); backdrop-filter: saturate(140%) blur(12px); transform: translateY(0); transition: transform .24s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease; }
-.meal-header.is-hidden { transform: translateY(calc(-100% - 2px)); }
-.meal-header.is-at-top { top: 50px; height: 24px; padding-top: 0; padding-bottom: 0; border-color: transparent; background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
-.meal-header a { color: inherit; text-decoration: none; }
-.meal-owner { font-weight: 400; }
-.meal-header nav { display: flex; gap: 23px; font-weight: 300; }
+.detail-header { position: fixed; z-index: 100; top: 0; right: 0; left: 0; display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 max(32px, calc(50% - 600px)); border-bottom: 1px solid rgba(255,255,255,.5); background: rgba(255,255,255,.38); box-shadow: 0 8px 28px rgba(18,18,18,.055), inset 0 -1px 0 rgba(0,0,0,.025); color: #000; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 20px; font-weight: 300; line-height: 24px; white-space: nowrap; -webkit-backdrop-filter: saturate(140%) blur(12px); backdrop-filter: saturate(140%) blur(12px); transform: translateY(0); transition: transform .24s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.detail-header.is-hidden { transform: translateY(calc(-100% - 2px)); }
+.detail-header.is-at-top { top: 50px; height: 24px; padding-top: 0; padding-bottom: 0; border-color: transparent; background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.detail-header a { color: inherit; text-decoration: none; }
+.detail-owner { font-weight: 400; }
+.detail-header nav { display: flex; gap: 23px; font-weight: 300; }
 .meal-logo { position: absolute; z-index: 3; top: 286px; left: 120px; width: 267px; height: 68px; max-width: none; }
 .meal-hero h1 { position: absolute; z-index: 3; top: 346px; left: 120px; width: 520px; margin: 0; font-size: 20px; font-weight: 300; line-height: 90px; }
 .meal-rule { position: absolute; z-index: 3; top: 663px; left: 120px; width: 43px; height: 1px; background: #fff; }
@@ -561,11 +556,11 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .ab-connector { position: absolute; z-index: 3; top: 187px; left: 180px; width: 133px; height: 86px; overflow: visible; fill: none; stroke: #009b92; stroke-width: 1.2; stroke-dasharray: 4 4; }
 
 @media (max-width: 900px) {
-  .meal-header { height: 58px; padding-right: 24px; padding-left: 24px; font-size: 15px; }
-  .meal-header.is-at-top { top: 32px; height: 20px; }
-  .meal-header nav { gap: 16px; }
+  .detail-header { height: 58px; padding-right: 24px; padding-left: 24px; font-size: 15px; }
+  .detail-header.is-at-top { top: 32px; height: 20px; }
+  .detail-header nav { gap: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .meal-header { transition: none; }
+  .detail-header { transition: none; }
 }
