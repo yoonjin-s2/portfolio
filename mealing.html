@@ -9,9 +9,11 @@
     <script src="./header-scroll.js?v=2" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,700&amp;family=Noto+Rashi+Hebrew:wght@400&amp;family=Noto+Serif+Tamil:ital,wght@0,400;1,400;1,700&amp;family=Oswald:wght@300;700&amp;family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/css/SpoqaHanSansNeo.css" rel="stylesheet" />
     <link rel="preload" as="image" href="./assets/n4028-imgGroup571.png" />
-    <link rel="stylesheet" href="./styles.css?v=detail-glass-2" />
+    <link rel="stylesheet" href="./styles.css?v=mealing-fidelity-pass-20261130-72" />
+    <script src="./mealing-feature-one.js?v=20261130-4" defer></script>
   </head>
   <body class="mealing-body">
     <header class="detail-header is-at-top" data-scroll-header>
@@ -22,20 +24,26 @@
       </nav>
     </header>
     <main class="mealing-viewport">
+      <div class="meal-footer-bleed" aria-hidden="true"></div>
       <div class="mealing-stage">
         <section class="meal-hero" aria-labelledby="mealing-title">
           <div class="meal-hero-art">
             <img src="./assets/n4028-imgGroup571.png" alt="MEALING application screens" />
           </div>
-          <img class="meal-logo" src="./assets/n4028-img1.svg" alt="MEALING" />
-          <h1 id="mealing-title">A Home-Cooking Community Commerce App</h1>
+          <h1 id="mealing-title" class="meal-logo">mealing</h1>
+          <p class="meal-subtitle">A Home-Cooking<br />Community App</p>
           <div class="meal-rule" aria-hidden="true"></div>
-          <dl class="meal-meta"><div><dt>Period</dt><dd>Dec 2020 - April 2022</dd></div><div><dt>Contribution</dt><dd>Service Design 40%, UX Design 100%, UI Design 80%, Operation 100%</dd></div></dl>
+          <div class="meal-meta">
+            <p><strong>Role </strong>Co-founder &amp; CPO</p>
+            <p><strong>Scope </strong>Product &amp; Project Management 100% · UX/UI Design 80%</p>
+            <p>User Research 100% · Operations 100% · Marketing 20%</p>
+            <p><strong>Timeline </strong>Dec 2020 - April 2022</p>
+          </div>
         </section>
 
         <section class="meal-overview">
           <h2>Overview</h2>
-          <p>As the COVID-19 pandemic continued, interest in home cooking and meal kits grew. With restrictions on outdoor activities, people increasingly cooked at home and shared their meals online. Home cooking became more than simply preparing food: creating a beautiful, delicious meal became a way to take pride in everyday life and express a sense of living well.<br />Despite this growing interest, few services connected home-cooking content with opportunities to purchase related products. We set out to build a <strong>social commerce platform where users could share home-cooking content and purchase products featured in posts.</strong><br />I conducted user research with both content creators and consumers, exploring each group’s needs and behaviors. The resulting insights informed the platform’s planning and design.</p>
+          <p>As the COVID-19 pandemic continued, interest in home cooking and meal kits grew. With restrictions on outdoor activities, people increasingly cooked at home and shared their meals online. Home cooking became more than simply preparing food: creating a beautiful, delicious meal became a way to take pride in everyday life and express a sense of living well.<br />Despite this growing interest, few services connected home-cooking content with opportunities to purchase related products. We set out to build a <strong>social commerce platform where users could share home-cooking content and purchase products featured in posts.</strong><br />Before designing the service, I conducted research with both content creators and consumers. Insights from these two groups guided the app’s design and development.</p>
           <section class="overview-diagram" aria-label="MEALING service-design process">
             <img class="overview-triangle overview-triangle-service" src="./assets/n4028-overview-ux.svg" alt="" />
             <img class="overview-triangle overview-triangle-operation" src="./assets/n4028-overview-operation.svg" alt="" />
@@ -70,12 +78,16 @@
 
         <section class="meal-research">
           <h2>Research</h2>
+          <span class="research-flow research-flow-consumer" aria-hidden="true"></span>
+          <span class="research-flow research-flow-creator-loop" aria-hidden="true"></span>
+          <span class="research-flow research-flow-creator" aria-hidden="true"></span>
           <div class="meal-research-copy consumer-copy">
-            <p class="research-intro">I researched content creators and consumers as separate groups. To understand consumers’ behaviors and needs, I conducted in-depth interviews with 14 users who followed at least 30 home-cooking accounts.</p>
+            <p class="research-intro">To understand consumers’ behaviors and needs, I conducted in-depth interviews with 14 users who followed at least 30 home-cooking accounts.</p>
             <div class="research-body">
               <p>I organized the interview findings into an affinity diagram to identify shared behaviors and needs. This revealed insights into content presentation and organization, community interactions, and search experiences. Based on their motivations, I categorized consumers into exploratory and goal-oriented groups.</p>
-              <p>Goal-oriented consumers experienced greater difficulty finding and using the information they needed. Their goals also aligned closely with the platform’s business objectives, so I examined their experiences in greater depth.</p>
-              <p>I created user journey maps for “finding meal ideas” and “discovering new products” to examine users’ actions and pain points at each stage. This revealed that even after discovering content that interested them, users struggled to find the product or recipe information they needed.</p>
+              <p>Exploratory users could also become goal-oriented after coming across meal ideas or tableware that caught their interest. At that point, they had a clear goal: to find related information or products that suited their needs.</p>
+              <p>Goal-oriented users experienced greater difficulty finding and using the information they needed. Their goals also aligned closely with the platform’s business objectives, so I examined their experiences in greater depth.</p>
+              <p>I created user journey maps for “finding meal ideas” and “discovering new products” to examine users’ actions and pain points at each stage. Users wanted the exact recipes and products from the posts they had seen, but struggled to find them.</p>
             </div>
           </div>
 
@@ -93,48 +105,79 @@
           <img class="figma-research-layer research-benchmark-instagram" src="./assets/n4028-research-benchmark-instagram@2x.png" alt="Instagram" />
 
           <article class="research-card research-consumer-card" aria-label="Consumer interview insight">
-            <img src="./assets/n4028-research-consumer-portrait@2x.png" alt="Consumer interview participant" />
+            <img src="./assets/n4028-research-consumer-portrait@3x.png" alt="Consumer interview participant" />
             <blockquote>“I want new options beyond the same meals.”</blockquote>
-            <dl class="research-persona">
-              <div><dt>Name</dt><dd>Sujin Kim</dd></div>
-              <div><dt>Age</dt><dd>35</dd></div>
-              <div><dt>Location</dt><dd>Seoul, Korea</dd></div>
-              <div><dt>Family</dt><dd>Married<br />1 Child</dd></div>
-            </dl>
+            <p class="research-persona-summary">Sujin Kim (35)<br />Seoul, Korea<br />Married, 1 Child</p>
             <div class="research-card-column pain-column"><h3>Pain Points</h3><p>Deciding what to eat every day is difficult.<br />Searching for food information is tedious.<br />The true lowest price is hard to identify.<br />Leftover ingredients need to be used quickly.</p></div>
             <div class="research-card-column goals-column"><h3>Goals</h3><p>Discover trending ingredients.<br />Open recipes for unfamiliar dishes immediately.<br />Buy ingredients at the lowest price.<br />Find recipes using ingredients already at home.</p></div>
           </article>
+          <p class="research-badge consumer-research-badge">Conducted in-depth interviews with 14 participants.</p>
+
+          <section class="consumer-findings" aria-label="Consumer research findings">
+            <article class="consumer-affinity">
+              <h3>Affinity Diagram</h3>
+              <p>Deriving user insights by <strong>content<br />consumption type</strong>, based on IDI findings</p>
+              <img class="consumer-affinity-notes" src="./assets/n4028-research-consumer-diagram@2x.png" alt="" aria-hidden="true" />
+              <div class="consumer-affinity-art" role="img" aria-label="Exploratory and goal-oriented consumer affinity diagram">
+                <i aria-hidden="true"></i><i aria-hidden="true"></i>
+                <h4 class="affinity-exploratory-title">Exploratory users</h4>
+                <h4 class="affinity-goal-title">Goal-oriented users</h4>
+                <p class="affinity-exploratory-copy">Browse the platform without<br />a specific goal, discovering<br />content that interests them.</p>
+                <p class="affinity-goal-copy">Search with a specific goal<br />to find the content<br />or products they need.</p>
+              </div>
+            </article>
+            <article class="consumer-journey">
+              <h3>Journey Map</h3>
+              <p>Analyzed how goal-oriented users <strong>find meal ideas</strong> and <strong>discover new products</strong> to uncover insights.</p>
+              <img class="consumer-journey-art journey-map-a" src="./assets/n4028-research-journey-a@2x.png" alt="Meal-idea discovery journey map" />
+              <img class="consumer-journey-art journey-map-b" src="./assets/n4028-research-journey-b@2x.png" alt="Product-discovery journey map" />
+            </article>
+            <article class="consumer-summary">
+              <span>Summary</span>
+              <div class="summary-flow"><b><img src="./assets/n4028-strategy-consumer.svg" alt="" />Contents Consumer</b><i>Exploratory</i><i>Goal-oriented</i><em>Discover Meal Ideas &amp; Products</em><em>Find Recipes</em><em>Buy Products</em></div>
+              <svg class="consumer-summary-connectors" viewBox="0 0 771 160" aria-hidden="true">
+                <defs><marker id="consumer-arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#bd0038" /></marker></defs>
+                <path d="M247.5 46V54M247.5 54H139.5V64M247.5 54H359.5V64M139.5 88V109M359.5 88V99H308V109M359.5 99H410.5V109" />
+                <path class="consumer-action-arrow" d="M413 76H440M462 122H494" marker-end="url(#consumer-arrow)" />
+              </svg>
+              <p>IA &amp; Service Structure Based on User Types<br /><small>Flows &amp; Features Supporting User Goals</small></p>
+            </article>
+          </section>
 
           <article class="research-card creator-insight-card creator-insight-a" aria-label="Record-keeper creator insight">
-            <img src="./assets/n4028-research-creator-a@2x.png" alt="Creator interview participant" />
-            <blockquote>“This table brings back<br />the moment.”</blockquote>
+            <img src="./assets/n4028-research-creator-a@3x.png" alt="Creator interview participant" />
+            <blockquote>The content brings<br />back the moment.</blockquote>
             <h3>Goals</h3>
-            <p>Connect comfortably with people who share an interest in home cooking.<br />See cutlery details easily and buy at the lowest price.</p>
+            <ul><li>Connect with fellow home cooking enthusiasts</li><li>Write and share recipes easily</li></ul>
           </article>
 
           <article class="research-card creator-insight-card creator-insight-b" aria-label="Information-provider creator insight">
-            <img src="./assets/n4028-research-creator-b@2x.png" alt="Creator interview participant" />
-            <blockquote>“Reactions to my table<br />make me proud.”</blockquote>
+            <img src="./assets/n4028-research-creator-b@3x.png" alt="Creator interview participant" />
+            <blockquote>Reactions to my<br />content make me<br />proud of my work.</blockquote>
             <h3>Goals</h3>
-            <p>Use a structure that makes information easy to share.<br />Write quickly and conveniently with structured templates.</p>
+            <ul><li>Share information</li><li>Create posts quickly with templates</li></ul>
           </article>
+          <p class="research-badge creator-research-badge">Conducted in-depth interviews with 6 participants.</p>
 
           <section class="creator-affinity-current" aria-label="Creator affinity diagram">
             <div class="creator-affinity-cover" aria-hidden="true"></div>
             <h3>Affinity Diagram</h3>
-            <p class="creator-affinity-intro"><span>IDI 내용 기반으로</span><br /><strong>콘텐츠 발행 유형 및 동기에 따라</strong> 소비자 인사이트 도출</p>
-            <div class="creator-affinity-circles" aria-hidden="true"><i></i><i></i></div>
-            <img src="./assets/n4028-research-creator-strip@2x.png" alt="" />
-            <h4 class="creator-type creator-type-record">기록형</h4>
-            <h4 class="creator-type creator-type-info">정보제공형</h4>
-            <p class="creator-type-copy creator-type-copy-record">예쁜 콘텐츠 발행 및<br />사람들과 진정한 소통 추구</p>
-            <p class="creator-type-copy creator-type-copy-info">정보 제공 위주의 콘텐츠 생성 및<br />상업적 목적 有</p>
+            <p class="creator-affinity-intro">Creator insights from IDIs by<br /><strong>publishing style &amp; motivation.</strong></p>
+            <img class="creator-affinity-notes" src="./assets/n4028-research-creator-strip@2x.png" alt="" aria-hidden="true" />
+            <div class="creator-affinity-art" role="img" aria-label="Personal-journaling and information-sharing creator affinity diagram">
+              <i aria-hidden="true"></i><i aria-hidden="true"></i>
+              <h4 class="creator-record-title">Personal<br />Journaling</h4>
+              <h4 class="creator-info-title">Information<br />Sharing</h4>
+              <p class="creator-record-copy">Document their<br />beautiful home-<br />cooked meals</p>
+              <p class="creator-info-copy">Share useful<br />information</p>
+              <strong>Commercial Purposes</strong>
+            </div>
             <span class="creator-affinity-divider" aria-hidden="true"></span>
           </section>
 
           <section class="research-benchmark" aria-label="Publishing-page benchmarking">
             <h3>Benchmarking</h3>
-            <p class="benchmark-intro">Analyzed publishing pages from existing channels<br />using heuristic evaluation criteria.</p>
+            <p class="benchmark-intro">Reviewing existing creation interfaces<br />using <strong>usability heuristics</strong>.</p>
             <div class="benchmark-channels" aria-hidden="true">
               <span><img src="./assets/n4028-research-benchmark-instagram@2x.png" alt="" /></span>
               <span><img src="./assets/n4028-research-benchmark-logo-b@2x.png" alt="" /></span>
@@ -143,47 +186,83 @@
             </div>
             <div class="benchmark-evaluation">
               <svg class="benchmark-thumb up" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21h4V9H1v12Zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2Z" /></svg>
-              <p class="benchmark-positive"><span>(Intuitive)</span> Simple, photo-led publishing<br /><span>(Useful)</span> Easy photo editing and a clear flow</p>
-              <svg class="benchmark-thumb down" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21h4V9H1v12Zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2Z" /></svg>
-              <p class="benchmark-negative"><span>(User control)</span> Photos cannot be edited after publishing<br /><span>(Intuitive)</span> Published posts differ from the writing view<br /><span>(Aesthetic)</span> Tight line spacing reduces readability</p>
+              <p class="benchmark-positive"><span>Flexibility &amp; Efficiency of Use:</span> Simple photo-based publishing<br />with built-in editing tools</p>
+              <svg class="benchmark-thumb down" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3H6c-.83 0-1.54.5-1.84 1.22L1.14 11.27A2 2 0 0 0 1 12v2c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 23l6.58-6.59c.37-.36.59-.86.59-1.41V5c0-1.1-.9-2-2-2Zm4 0v12h4V3h-4Z" /></svg>
+              <p class="benchmark-negative"><span>User Control &amp; Freedom:</span> No photo edits after posting<br /><span>Consistency:</span> Formatting changes after publishing<br /><span>Flexibility:</span> Some templates are too rigid for recipe writing.</p>
             </div>
           </section>
 
+          <section class="creator-summary" aria-label="Creator research summary">
+            <span>Summary</span>
+            <div class="creator-summary-flow">
+              <b>Contents Creators</b>
+              <i>Personal Journaling</i>
+              <i>Information Sharing</i>
+              <em>Commercial Purposes</em>
+            </div>
+            <svg class="creator-summary-connectors" viewBox="0 0 750 160" aria-hidden="true">
+              <defs><marker id="creator-arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#bd0038" /></marker></defs>
+              <path class="creator-structure-lines" d="M204 48V56M204 56H127.5V65M204 56H285.5V65" />
+              <path class="creator-dotted-lines" d="M127.5 89V101H208.5V114M285.5 89V101H208.5" />
+              <path class="creator-action-arrow creator-action-arrow-top" d="M359 77H377" marker-end="url(#creator-arrow)" />
+              <path class="creator-action-arrow creator-action-arrow-bottom" d="M290 126H303" marker-end="url(#creator-arrow)" />
+            </svg>
+            <p class="creator-summary-purpose">Provide creation tools tailored to each purpose.</p>
+            <p class="creator-summary-revenue">Support creator monetization through store and affiliate links.</p>
+          </section>
+
           <div class="meal-research-copy creator-copy">
-            <p class="research-intro">To understand creators’ motivations and needs throughout the publishing process, we conducted in-depth interviews with six home-cooking content creators.</p>
+            <p class="research-intro">I conducted in-depth interviews with content creators to understand their publishing motivations and needs throughout the creation process.</p>
             <div class="research-body">
-              <p>We organized the interviews in an affinity diagram and identified two primary creator types: record keepers and information providers. Record keepers valued documenting their tables and connecting with people who shared their interests, while information providers published useful content or created posts for commercial purposes. Both groups needed structured templates and easier ways to share information.</p>
-              <p>We also reviewed existing publishing tools using heuristic evaluation criteria. Photo-led publishing and editing flows worked well, but creators could not revise images after publishing, and the final post often differed from the writing screen.</p>
-              <p>These findings shaped a purpose-driven writing experience that supports quick photo records, structured information sharing, and continued motivation through reactions and conversation.</p>
+              <p>Through affinity mapping, I identified two main creator types: record-oriented creators, who valued documenting their meals and connecting with people with similar interests, and information-sharing creators, who focused on providing useful information. Both groups ultimately aimed to monetize their content.</p>
+              <p>The interviews also revealed different sharing needs, from simply posting home-cooked meals to sharing recipes or product information. I benchmarked social platforms that supported these different goals, examining their publishing flows and editing tools. The review highlighted strengths in simple, photo-based publishing and easy photo editing. However, some platforms’ creation interfaces were poorly suited to writing and publishing recipes. Other usability issues included restrictions on editing photos after publication and discrepancies between the editing screen and the final post.</p>
+              <p>These findings informed two design priorities: supporting different publishing goals and encouraging continued posting. I designed a creation experience that supported both simple photo-based documentation and structured sharing of recipes and product information through templates. Feedback and community interactions were also intended to encourage creators to keep posting.</p>
+              <p>To support their shared monetization goals, I designed the creation flow so creators could attach store or affiliate links directly to product images. This would give viewers direct access to featured products and provide creators with a way to earn revenue from their content.</p>
             </div>
           </div>
         </section>
 
         <section class="meal-strategy">
-          <h2>UX Strategy</h2>
+          <h2>Strategy</h2>
           <div class="strategy-pillars" aria-label="UX strategy principles">
             <div><span>EASY</span></div>
             <div><span>SEAMLESS</span></div>
-            <div><span>ACTING</span></div>
+            <div><span>ENGAGING</span></div>
           </div>
           <div class="strategy-audience strategy-consumer"><img src="./assets/n4028-strategy-consumer.svg" alt="" /><span>Content<br />Consumer</span></div>
           <div class="strategy-audience strategy-creator"><img src="./assets/n4028-strategy-creator.svg" alt="" /><span>Content<br />Creator</span></div>
           <div class="strategy-grid">
-            <article><h3>UX Writing</h3><ul><li>Easy-to-understand labels</li><li>Friendly copy</li></ul></article>
-            <article><h3>Contents</h3><ul><li>View all information in a post</li><li>Buy at the lowest price</li></ul></article>
-            <article><h3>Communication</h3><ul><li>Encourage following</li><li>Promote likes and saves</li><li>Build rapport</li></ul></article>
-            <article><h3>IA</h3><ul><li>Clear categories</li><li>Easy sign-up</li></ul></article>
-            <article><h3>Search</h3><ul><li>Combined search</li></ul></article>
-            <article><h3>Usability</h3><ul><li>Easy-to-understand labels</li><li>Friendly copy</li></ul></article>
-            <article><h3>Writing Page</h3><ul><li>View all information in a post</li><li>Buy at the lowest price</li></ul></article>
-            <article><h3>Motivation</h3><ul><li>Make creating content easier</li><li>Support home-cooking conversations</li></ul></article>
+            <article><h3>UX Writing</h3><ul><li>Clear, easy-to-understand labels</li><li>Friendly, helpful copy</li></ul></article>
+            <article><h3>Content</h3><ul><li>Direct access to product details and recipes</li><li>Product details linked directly to purchase pages</li></ul></article>
+            <article><h3>Communication</h3><ul><li>Encourage following and community interaction</li><li>Encourage likes and saves</li></ul></article>
+            <article><h3>Onboarding</h3><ul><li>Clear content categories</li><li>Simple sign-up process</li></ul></article>
+            <article><h3>Search</h3><ul><li>Search with combined keywords</li></ul></article>
+            <article><h3>Usability</h3><ul><li>Easy-to-use content editor</li><li>Templates tailored to each content type</li></ul></article>
+            <article><h3>Content Creation</h3><ul><li>Editing tools available while writing</li><li>Easy linking to previously created content</li></ul></article>
+            <article><h3>Motivation</h3><ul><li>Encourage posting by reducing effort</li><li>Support conversations about home cooking with followers</li></ul></article>
           </div>
         </section>
 
         <section class="meal-wireframe">
           <h2>Wireframe</h2>
-          <p>Created wireframes for both user-facing and admin screens in Figma.</p>
-          <img class="figma-wireframes" src="./assets/n4028-wireframes-latest@3x.png" alt="MEALING user and admin wireframes from Figma" />
+          <p>I designed flows for content discovery, content creation, and product purchases based on needs identified through user research. Using Figma, I created wireframes for both user-facing and admin interfaces, defining the layout of key features and navigation between screens.</p>
+          <div class="figma-wireframes" role="img" aria-label="MEALING user and admin wireframes from Figma">
+            <img class="wireframe-01" src="./assets/n4028-wire-01@4x.png" alt="" />
+            <img class="wireframe-02" src="./assets/n4028-wire-02@4x.png" alt="" />
+            <img class="wireframe-03" src="./assets/n4028-wire-03@4x.png" alt="" />
+            <img class="wireframe-04" src="./assets/n4028-wire-04@4x.png" alt="" />
+            <img class="wireframe-05" src="./assets/n4028-wire-05@4x.png" alt="" />
+            <img class="wireframe-06" src="./assets/n4028-wire-06@4x.png" alt="" />
+            <img class="wireframe-07" src="./assets/n4028-wire-07@4x.png" alt="" />
+            <img class="wireframe-08" src="./assets/n4028-wire-08@4x.png" alt="" />
+            <img class="wireframe-09" src="./assets/n4028-wire-09@4x.png" alt="" />
+            <img class="wireframe-11" src="./assets/n4028-wire-11@4x.png" alt="" />
+            <img class="wireframe-10" src="./assets/n4028-wire-10-full@3x.png" alt="" />
+            <img class="wireframe-repeat-01" src="./assets/n4028-wire-01@4x.png" alt="" />
+            <img class="wireframe-repeat-02" src="./assets/n4028-wire-02@4x.png" alt="" />
+            <img class="wireframe-repeat-03" src="./assets/n4028-wire-03@4x.png" alt="" />
+            <img class="wireframe-repeat-04" src="./assets/n4028-wire-04@4x.png" alt="" />
+          </div>
         </section>
 
         <section class="meal-features" aria-labelledby="key-features-title">
@@ -192,44 +271,67 @@
           <article class="figma-feature feature-one">
             <div class="feature-copy-exact">
               <span class="feature-number">01</span>
-              <h3>View Product Information and Recipes Directly from Photos</h3>
-              <p>Products in a photo display both the brand and product name and link to the lowest-price retailer when selected. The long-term business model was designed to support purchases directly in the app. Selecting a food marker opens its recipe: the creator’s linked recipe when available, or the search results for that dish otherwise.</p>
+              <h3>A Detail Page with Direct Access<br />to Product Information and Recipes</h3>
+              <p>The page displays the brand and name of each product featured in the photo. Selecting a product takes users to the linked shopping page.<br /><br />Tapping the food button opens the creator’s own recipe if one is linked. Otherwise, users are directed to in-app search results for that dish, where they can explore related recipes.<br /><br />Creators could monetize their content through links to their own stores or affiliate links. Future plans included in-app purchasing, with creators earning commissions on purchases generated through their content.</p>
             </div>
             <div class="feature-gray-panel feature-one-panel" aria-hidden="true"></div>
-            <img class="feature-one-phone" src="./assets/n4028-feature-01-phone@3x.png" alt="MEALING post with product and recipe markers" />
+            <div class="feature-one-phone" data-feature-one-rotator data-feature-one-state="0" role="img" aria-label="MEALING post cycling through product and recipe markers">
+              <img class="feature-one-phone-base" src="./assets/n4028-feature-01-phone@3x.png" alt="" />
+              <div class="feature-one-photo-states" aria-hidden="true">
+                <img class="feature-one-photo-base" src="./assets/n4028-keyfeature-02@4x.png" alt="" />
+                <img class="feature-one-photo-state is-active" src="./assets/n4028-keyfeature-02@4x.png" alt="" />
+                <img class="feature-one-photo-state" src="./assets/n4028-keyfeature-01@4x.png" alt="" />
+                <span class="feature-one-plate-label">
+                  <strong>Villeroy &amp; Boch</strong>
+                  <small>Winter Flat Plate</small>
+                </span>
+              </div>
+            </div>
+            <div class="feature-one-annotations" aria-label="Post page content areas">
+              <i class="feature-one-range feature-one-range-content" aria-hidden="true"></i>
+              <span class="feature-one-label feature-one-label-content">Content</span>
+              <i class="feature-one-range feature-one-range-recipe" aria-hidden="true"></i>
+              <span class="feature-one-label feature-one-label-recipe">Recipe</span>
+              <i class="feature-one-range feature-one-range-product" aria-hidden="true"></i>
+              <span class="feature-one-label feature-one-label-product">Product</span>
+            </div>
           </article>
 
           <article class="figma-feature feature-two">
             <div class="feature-gray-panel feature-two-panel" aria-hidden="true"></div>
             <p class="feature-screen-label feature-screen-label-a">Search for “carbonara”</p>
             <p class="feature-screen-label feature-screen-label-b">Add search term “spinach”</p>
-            <img class="feature-two-screen feature-two-screen-a" src="./assets/n4028-feature-02-search@3x.png" alt="MEALING carbonara search results" />
+            <div class="feature-two-screen feature-two-screen-a">
+              <div class="feature-two-screen-viewport">
+                <img class="feature-two-screen-image" src="./assets/n4028-feature-02-search-exact@4x.png" alt="MEALING carbonara search results" />
+              </div>
+            </div>
             <img class="feature-screen-arrow-dot" src="./assets/n4028-feature-02-arrow-dot.svg" alt="" aria-hidden="true" />
             <img class="feature-screen-arrow" src="./assets/n4028-feature-02-arrow.svg" alt="" aria-hidden="true" />
-            <img class="feature-two-screen feature-two-screen-b" src="./assets/n4028-feature-02-filter@3x.png" alt="MEALING search results refined with spinach" />
+            <div class="feature-two-screen feature-two-screen-b">
+              <div class="feature-two-screen-viewport">
+                <img class="feature-two-screen-image" src="./assets/n4028-feature-02-filter-exact@4x.png" alt="MEALING search results refined with spinach" />
+              </div>
+            </div>
             <div class="feature-copy-exact feature-two-copy">
               <span class="feature-number">02</span>
               <h3>A Search Page Tailored to a Food Community</h3>
-              <p>Searching for a dish shows community posts, recipes, and videos. Posts the user previously liked or saved appear first, making familiar content easier to find and encouraging continued use of saves. To address the difficulty of deciding what to cook with ingredients already at home, users can combine search terms and find recipes that use a specific ingredient in the dish they want.</p>
+              <p>When users search for a dish, results are grouped into posts, recipes, and videos, with previously liked or saved content shown first.<br /><br />Interview participants reported difficulty finding posts they had liked or saved on social media, sometimes forgetting they had saved them at all. I prioritized this content to help users find it again and improve search satisfaction. Making saved content useful in future searches was also intended to encourage users to keep saving posts.<br /><br />Users also struggled to find dishes they could make with ingredients left in their fridge. I added support for combining multiple ingredient keywords in a single search. For example, searching for spinach, carrots, and apples returns dishes that use all three ingredients. Users can also combine a dish name with a specific ingredient to find recipes that match both.</p>
             </div>
           </article>
 
           <article class="figma-feature feature-three">
             <div class="feature-card-copy feature-three-copy">
               <span class="feature-number">03</span>
-              <h3>Writing Page</h3>
-              <p>The writing page mirrors the published result so creators can preview their content. Users also found features difficult to learn when they were split across multiple pages, so the tools available while writing were placed directly above the keyboard for immediate use.</p>
+              <h3>An Editor That Shows How Posts Will Look When Published</h3>
+              <p>I designed the editor to display content as it would appear after publishing, allowing creators to see the final result as they write.<br />Participants reported that tools spread across multiple screens were difficult to learn and use. I grouped the creation tools above the keyboard so creators could see the available options at a glance and apply them directly while writing.</p>
             </div>
             <div class="feature-gray-panel feature-three-panel">
               <div class="feature-device" aria-label="MEALING writing page">
-                <div class="feature-device-screen"><img src="./assets/n4028-writing-base-raw.png" alt="MEALING writing page" /></div>
-                <img class="feature-device-photo" src="./assets/n4028-writing-photo-raw.png" alt="" aria-hidden="true" />
-                <div class="feature-device-tools" aria-label="Writing tools positioned above the keyboard">
-                  <img class="feature-tools-bg" src="./assets/n4028-writing-toolbar-bg.svg" alt="" aria-hidden="true" />
-                  <img class="feature-tools-keyboard" src="./assets/n4028-writing-keyboard-raw.png" alt="" aria-hidden="true" />
-                  <div class="feature-tool-buttons" aria-hidden="true"><span><i>📷</i> Photo</span><span><i>🧑‍🍳</i> Recipe</span><span><b>B</b> Bold</span></div>
+                <div class="feature-device-viewport">
+                  <img class="feature-device-exact" src="./assets/n4028-feature-03-exact@3x.png" width="684" height="1737" alt="MEALING writing page with publishing tools above the keyboard" />
+                  <img class="feature-device-toolbar-exact" src="./assets/n4028-feature-03-toolbar@3x-v2.png" width="683" height="623" alt="" aria-hidden="true" />
                 </div>
-                <span class="feature-device-border" aria-hidden="true"></span>
               </div>
             </div>
           </article>
@@ -237,42 +339,33 @@
           <article class="figma-feature feature-four">
             <div class="feature-card-copy feature-four-copy">
               <span class="feature-number">04</span>
-              <h3>My Page</h3>
-              <p>The writing page mirrors the published result so creators can preview their content. Users also found features difficult to learn when they were split across multiple pages, so the tools available while writing were placed directly above the keyboard for immediate use.</p>
+              <h3>A Profile Page That Keeps Following Lists Private</h3>
+              <p>User research revealed that people hesitated to follow others because they did not want their following lists to be public. I kept these lists private so users could follow and connect more comfortably. Participants appreciated this approach in follow-up interviews.<br />Recipes and regular posts also served different creation and browsing needs. I designed separate creation pages for each and organized them separately on the profile page to make browsing easier.</p>
             </div>
-            <div class="feature-gray-panel feature-four-panel">
-              <div class="feature-device" aria-label="MEALING My Page">
-                <div class="feature-device-screen"><img src="./assets/n4028-writing-base-raw.png" alt="MEALING My Page screen" /></div>
-                <img class="feature-device-photo" src="./assets/n4028-writing-photo-raw.png" alt="" aria-hidden="true" />
-                <div class="feature-device-tools" aria-label="Writing tools positioned above the keyboard">
-                  <img class="feature-tools-bg" src="./assets/n4028-writing-toolbar-bg.svg" alt="" aria-hidden="true" />
-                  <img class="feature-tools-keyboard" src="./assets/n4028-writing-keyboard-raw.png" alt="" aria-hidden="true" />
-                  <div class="feature-tool-buttons" aria-hidden="true"><span><i>📷</i> Photo</span><span><i>🧑‍🍳</i> Recipe</span><span><b>B</b> Bold</span></div>
-                </div>
-                <span class="feature-device-border" aria-hidden="true"></span>
-              </div>
-            </div>
+            <div class="feature-gray-panel feature-four-panel" aria-hidden="true"></div>
+            <img id="feature-four-profile" class="feature-four-screen feature-four-screen-following" src="./assets/n4028-profile-following-user.png" width="630" height="1395" alt="MEALING profile post grid" />
+            <img class="feature-four-screen feature-four-screen-recipes" src="./assets/n4028-profile-recipes-user.png" width="630" height="1395" alt="MEALING profile recipe list" data-node-id="4168:9896" />
           </article>
 
           <section class="feature-ut" aria-labelledby="feature-ut-title">
-            <h3 id="feature-ut-title">UT</h3>
-            <p class="feature-test-intro">Continuous usability testing with target users and active customers</p>
+            <h3 id="feature-ut-title">Usability Testing</h3>
+            <p class="feature-test-intro">We conducted ongoing usability testing with target users and existing app users. Early tests revealed recurring confusion between the recipe and product information buttons displayed over photos. We added distinct icons to clarify the type of information each button provided and continued refining the app based on findings from subsequent tests.</p>
             <div class="feature-test-flow" aria-label="Usability testing process">
-              <span>1. Recruit participants</span><i class="flow-arrow flow-arrow-long"></i>
-              <span>2. Design and analyze usability tests</span><i class="flow-arrow flow-arrow-short"></i>
-              <span>3. Derive insights and refine the app</span>
+              <span>1. Participant Recruitment</span><i class="flow-arrow flow-arrow-long"></i>
+              <span>2. Usability Test Design &amp; Analysis</span><i class="flow-arrow flow-arrow-short"></i>
+              <span>3. Insights &amp; App Refinement</span>
             </div>
 
             <div class="ut-user-cards">
               <article>
-                <h4>A. New users</h4>
-                <p>Interested in home cooking but not yet familiar with the app</p>
-                <ul><li>Identify difficulties during first-time use</li><li>Check whether labels and features are easy to understand</li></ul>
+                <h4>A&nbsp; <strong>First-Time Users</strong></h4>
+                <p>Highly interested in home cooking<br />but unfamiliar with the app.</p>
+                <ul><li>Identify difficulties during initial app use.</li><li>Check whether labels and features are easy to understand.</li></ul>
               </article>
               <article>
-                <h4>B. Active users</h4>
-                <p>Highly engaged with home cooking, using the app at least twice a week with prior publishing experience</p>
-                <ul><li>Confirm whether all features are understood</li><li>Identify issues perceived in the current UI</li></ul>
+                <h4>B&nbsp; <strong>Regular Users</strong></h4>
+                <p>Familiar with home cooking, use the app at least twice a week, and have experience creating posts.</p>
+                <ul><li>Assess understanding of the app’s full feature set.</li><li>Identify usability issues in the current interface.</li><li>Identify new service opportunities.</li></ul>
               </article>
             </div>
 
@@ -288,19 +381,8 @@
             </div>
           </section>
 
-          <section class="feature-ab" aria-labelledby="feature-ab-title">
-            <h3 id="feature-ab-title">A/B Test</h3>
-            <p>Continuous usability testing with target users and active customers</p>
-            <div class="ab-panel">
-              <img class="ab-before" src="./assets/n4028-ab-before@3x.png" alt="Original CTA placement" />
-              <img class="ab-after" src="./assets/n4028-ab-after@3x.png" alt="Updated CTA placement" />
-              <span class="ab-highlight ab-highlight-before" aria-hidden="true"></span>
-              <svg class="ab-connector" viewBox="0 0 133 86" aria-hidden="true"><path d="M1 1 C31 1 43 12 43 34 C43 62 67 85 132 85" /></svg>
-              <span class="ab-highlight ab-highlight-after" aria-hidden="true"></span>
-              <p>Tested CTA placement with Firebase<br />to guide users toward following.<br /><strong>Click-through rate increased 2.25×</strong></p>
-            </div>
-          </section>
         </section>
+        <footer class="meal-footer"><em>Understanding people. Designing experiences. Building products.</em><a href="./index.html">Home</a></footer>
       </div>
     </main>
   </body>
