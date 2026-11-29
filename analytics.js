@@ -1,5 +1,13 @@
 (() => {
   const measurementId = "G-1KFNY2LYZ7";
+  const pagePath = window.location.pathname;
+  const pageFile = window.location.pathname.split("/").filter(Boolean).pop() || "index.html";
+  const pageNames = {
+    "index.html": "home",
+    "mealing.html": "mealing",
+    "luggage.html": "luggeasy",
+  };
+  const pageName = pageNames[pageFile] || pageFile.replace(/\.html$/i, "") || "home";
 
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function gtag() {
@@ -13,8 +21,17 @@
 
   window.gtag("js", new Date());
   window.gtag("config", measurementId, {
-    page_title: document.title,
-    page_path: `${window.location.pathname}${window.location.search}`,
+    send_page_view: false,
+  });
+
+  window.gtag("event", "page_view", {
+    page_title: pageName,
+    page_name: pageName,
+    project_name: pageName === "home" ? "portfolio" : pageName,
+    page_type: pageName === "home" ? "home" : "project",
+    document_title: document.title,
+    page_location: window.location.href,
+    page_path: pagePath,
   });
 
   const track = (eventName, parameters = {}) => {
