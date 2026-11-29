@@ -2,7 +2,7 @@
   const rotator = document.querySelector("[data-feature-one-rotator]");
   if (!rotator) return;
 
-  const states = [...rotator.querySelectorAll(".feature-one-photo-state")];
+  const states = [...rotator.querySelectorAll(".feature-one-phone-state")];
   if (states.length < 2) return;
 
   let activeIndex = 0;
@@ -23,7 +23,7 @@
 
   const start = () => {
     stop();
-    timer = window.setInterval(() => show(activeIndex + 1), 1000);
+    timer = window.setInterval(() => show(activeIndex + 1), 2000);
   };
 
   document.addEventListener("visibilitychange", () => {
