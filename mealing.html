@@ -6,6 +6,7 @@
     <meta name="description" content="MEALING home-cooking community commerce app" />
     <title>MEALING · Yoonjin Shin</title>
     <script src="./analytics.js" defer></script>
+    <script src="./header-scroll.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -13,19 +14,19 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body class="mealing-body">
+    <header class="meal-header is-at-top" data-scroll-header>
+      <a class="meal-owner" href="./index.html">YOONJIN SHIN</a>
+      <nav aria-label="Portfolio navigation">
+        <a href="./index.html#projects">All Projects</a>
+        <a href="./index.html#resume">Resume</a>
+      </nav>
+    </header>
     <main class="mealing-viewport">
       <div class="mealing-stage">
         <section class="meal-hero" aria-labelledby="mealing-title">
           <div class="meal-hero-art">
             <img src="./assets/n4028-imgGroup571.png" alt="MEALING application screens" />
           </div>
-          <header class="meal-header">
-            <a class="meal-owner" href="./index.html">YOONJIN SHIN</a>
-            <nav aria-label="Portfolio navigation">
-              <a href="./index.html#projects">All Projects</a>
-              <a href="./index.html#resume">Resume</a>
-            </nav>
-          </header>
           <img class="meal-logo" src="./assets/n4028-img1.svg" alt="MEALING" />
           <h1 id="mealing-title">A Home-Cooking Community Commerce App</h1>
           <div class="meal-rule" aria-hidden="true"></div>
