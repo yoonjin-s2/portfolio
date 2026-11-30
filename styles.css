@@ -183,8 +183,8 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .solution-copy { position: absolute; top: 3385px; left: 120px; width: 1199px; margin: 0; font-size: 20px; font-weight: 300; line-height: 35px; }
 .solution-panel { position: absolute; top: 3531px; left: 120px; width: 1200px; height: 600px; max-width: none; object-fit: fill; border-radius: 5px; }
 .detail-label { top: 4292px; }
-.detail-left-render { position: absolute; top: 4197px; left: -30px; width: 634px; height: 1030px; overflow: hidden; mix-blend-mode: multiply; }
-.detail-left-render img { position: absolute; top: -2604px; left: 0; width: 1485px; height: 5941px; max-width: none; }
+.detail-left-render { position: absolute; top: 4197px; left: 0; width: 604px; height: 1030px; overflow: visible; }
+.detail-left-render img { display: block; width: 604px; height: 1030px; max-width: none; object-fit: contain; }
 .detail-large-render { position: absolute; top: 4696px; left: 55px; width: 1493px; height: 1148px; max-width: none; object-fit: cover; mix-blend-mode: multiply; }
 .detail-guide, .detail-dot, .charger-callout-line { position: absolute; z-index: 3; max-width: none; }
 .guide-one { top: 4523px; left: 359px; width: 176px; height: 1px; }
@@ -531,7 +531,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .feature-number { display: block; margin: 0 0 12px; font-size: 20px; font-weight: 300; line-height: 30px; }
 .feature-copy-exact h3 { margin: 0 0 18px; font-size: 20px; font-weight: 300; line-height: 30px; }
 .feature-copy-exact p { margin: 0; font-size: 16px; font-weight: 300; line-height: 28px; }
-.feature-one-phone { position: absolute; z-index: 2; top: 72px; left: 954px; width: 211px; height: 581.3px; overflow: hidden; box-sizing: content-box; border: 5px solid #fff; border-radius: 23px; background: #fff; box-shadow: 0 4px 20px 3px rgba(0,0,0,.15); }
+.feature-one-phone { position: absolute; z-index: 2; top: 72px; left: 954px; width: 211px; height: 581px; overflow: hidden; box-sizing: content-box; border: 5px solid #fff; border-radius: 20px; background: #fff; box-shadow: 0 4px 20px 3px rgba(0,0,0,.15); }
 .feature-one-phone-state { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: fill; image-rendering: auto; opacity: 0; transition: opacity 600ms ease-in-out; }
 .feature-one-phone-state.is-active { opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
