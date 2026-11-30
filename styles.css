@@ -210,9 +210,13 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .lugg-footer { position: absolute; top: 6972px; left: 0; display: flex; align-items: center; justify-content: space-between; width: 1440px; height: 80px; padding: 0 120px; background: #f2f2f2; }
 .lugg-footer p { margin: 0; color: #646464; font-family: "Noto Serif Tamil", serif; font-size: 16px; font-style: italic; font-weight: 400; line-height: normal; }
 .lugg-footer a { color: #000; font-family: "Inter", sans-serif; font-size: 16px; font-weight: 600; line-height: normal; }
-.lugg-reveal { opacity: 0; transform: translateY(18px); transition: opacity .72s cubic-bezier(.2,.65,.3,1), transform .72s cubic-bezier(.2,.65,.3,1); will-change: opacity, transform; }
+.lugg-reveal { opacity: 0; transform: translateY(18px); transition: opacity 1.05s cubic-bezier(.2,.65,.3,1), transform 1.05s cubic-bezier(.2,.65,.3,1); will-change: opacity, transform; }
 .lugg-reveal.is-visible { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) { .lugg-reveal { opacity: 1; transform: none; transition: none; } }
+
+.meal-reveal { opacity: 0; transform: translateY(18px); transition: opacity 1.05s cubic-bezier(.2,.65,.3,1), transform 1.05s cubic-bezier(.2,.65,.3,1); will-change: opacity, transform; }
+.meal-reveal.is-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { .meal-reveal { opacity: 1; transform: none; transition: none; } }
 
 @media (max-width: 900px) {
   .home-page { min-height: 0; padding: 32px 24px 0; }
