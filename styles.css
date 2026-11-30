@@ -25,6 +25,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .card-visual { position: relative; width: 100%; aspect-ratio: 582 / 417; overflow: hidden; background: #d9d9d9; }
 .card-visual img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
 .theme-visual { position: relative; background: #f2f2f2; }
+.theme-visual .theme-home-group { position: absolute; top: 17.266%; left: 13.918%; width: 72.165%; height: auto; max-width: none; object-fit: contain; transform-origin: center; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
 .recommend-badge { position: absolute; z-index: 5; top: 20px; left: 20px; display: flex; align-items: center; justify-content: center; height: 27px; padding: 0 10px; border: 1px solid #000; border-radius: 5px; background: #fff; font-family: "Spoqa Han Sans Neo", "Apple SD Gothic Neo", sans-serif; font-size: 13px; font-weight: 400; line-height: 30px; }
 .theme-phone { position: absolute; top: 17.986%; width: 21.134%; height: 64.029%; overflow: hidden; border: 3px solid #fff; border-radius: 20px; box-shadow: 0 4px 20px 3px rgba(0,0,0,.15); }
 .theme-phone img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
@@ -48,6 +49,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .project-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 19px; }
 .project-tags span { padding: 6px 10px 5px; border-radius: 100px; background: #f4f4f4; font-family: "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; font-weight: 400; line-height: normal; white-space: nowrap; }
 .linked-card:hover .card-visual img { transform: scale(1.035); }
+.theme-card:hover .theme-visual .theme-home-group { transform: scale(1.065); }
 .mealing-card:hover .card-visual > img { transform: scale(1.035); }
 .luggage-card:hover .card-visual > img { transform: translateX(-22%) scale(1.035); }
 .package-card .card-visual { background: #f8f7f2; }
@@ -183,8 +185,8 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .solution-copy { position: absolute; top: 3385px; left: 120px; width: 1199px; margin: 0; font-size: 20px; font-weight: 300; line-height: 35px; }
 .solution-panel { position: absolute; top: 3531px; left: 120px; width: 1200px; height: 600px; max-width: none; object-fit: fill; border-radius: 5px; }
 .detail-label { top: 4292px; }
-.detail-left-render { position: absolute; top: 4197px; left: 0; width: 604px; height: 1030px; overflow: visible; }
-.detail-left-render img { display: block; width: 604px; height: 1030px; max-width: none; object-fit: contain; }
+.detail-left-render { position: absolute; z-index: 1; top: 4197px; left: 0; width: 1200px; height: 1336px; overflow: visible; }
+.detail-left-render img { display: block; width: 1200px; height: 1336px; max-width: none; object-fit: contain; object-position: left top; }
 .detail-large-render { position: absolute; top: 4696px; left: 55px; width: 1493px; height: 1148px; max-width: none; object-fit: cover; mix-blend-mode: multiply; }
 .detail-guide, .detail-dot, .charger-callout-line { position: absolute; z-index: 3; max-width: none; }
 .guide-one { top: 4523px; left: 359px; width: 176px; height: 1px; }

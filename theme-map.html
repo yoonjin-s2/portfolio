@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&amp;family=Inter:wght@300;400;700&amp;display=swap" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/css/SpoqaHanSansNeo.css" rel="stylesheet" />
-    <link rel="stylesheet" href="./theme-map.css?v=20261130-1" />
+    <link rel="stylesheet" href="./theme-map.css?v=20261130-2" />
   </head>
   <body class="theme-map-body" id="top">
     <div class="theme-stage">
@@ -54,7 +54,7 @@
         <section class="theme-projects" aria-labelledby="projects-title">
           <h2 id="projects-title">Projects</h2>
           <ul>
-            <li>Theme Map Detail Page Redesign <a href="#redesign">Detail↓</a></li>
+            <li>Theme Map Detail Page Redesign <a href="#redesign-anchor">Detail↓</a></li>
             <li>Theme Map URL Obfuscation</li>
             <li>Streamlined Theme Map Save Group Selection Flow <span>Detail↓</span></li>
             <li>Added Location-Specific Title Feature</li>
@@ -64,32 +64,59 @@
             <li>Built an In-App Theme Map Creation Page <span>Detail↓</span></li>
             <li>Added View Count Display to Theme Maps</li>
           </ul>
-          <img class="theme-projects-diagram" src="./assets/theme-projects-diagram.png" alt="Theme Map project flow diagrams" />
+          <img class="theme-projects-diagram" src="./assets/theme-projects-diagram.png?v=2" alt="Theme Map project flow diagrams" />
         </section>
 
+        <span class="theme-anchor theme-redesign-anchor" id="redesign-anchor" aria-hidden="true"></span>
         <section class="theme-redesign" id="redesign" aria-labelledby="redesign-title">
           <h2 id="redesign-title">01 Theme Map Detail Page Redesign</h2>
           <p class="theme-redesign-lead">I led a redesign of the Theme Map content pages shortly after taking ownership of the product, focusing on UX/UI improvements to increase favorites and encourage continuous user exploration, both key OKRs.</p>
           <div class="theme-redesign-panel">
-            <div class="before-toggle"><strong>BEFORE</strong><span>AFTER</span></div>
-            <div class="theme-before-phones">
-              <figure><img src="./assets/n4019-img2060-1.png" alt="Theme Map cover before redesign" /><figcaption>Cover</figcaption></figure>
-              <figure><img src="./assets/n4019-img2060-3b.png" alt="Theme Map image detail before redesign" /><figcaption>Detail (Image view)</figcaption></figure>
-              <figure><img src="./assets/n4019-img2061-6c.png" alt="Theme Map map detail before redesign" /><figcaption>Detail (Map view)</figcaption></figure>
+            <div class="before-toggle" role="tablist" aria-label="Theme Map redesign comparison">
+              <button class="comparison-tab before-tab" type="button" role="tab" aria-selected="true">BEFORE</button>
+              <button class="comparison-tab after-tab" type="button" role="tab" aria-selected="false">AFTER</button>
             </div>
-            <span class="issue-number issue-one">1</span>
-            <span class="issue-number issue-two">2</span>
-            <span class="issue-number issue-three">3</span>
-            <span class="issue-number issue-four">4</span>
-            <span class="issue-number issue-five">5</span>
-            <div class="theme-issues">
-              <ol>
-                <li>Highest-traffic cover page with no clear CTA.</li>
-                <li>Frequent navigation to place details instead of the map view.</li>
-                <li>Place information obstructs content images.</li>
-                <li>Weak connection between image and map views.</li>
-                <li>Redundant information across image and map views, with only the visual format differing.</li>
-              </ol>
+            <div class="theme-state theme-before-state">
+              <div class="theme-before-phones">
+                <figure><img src="./assets/theme-before-cover@3x.png" alt="Theme Map cover before redesign" /><figcaption>Cover</figcaption></figure>
+                <figure><img src="./assets/theme-before-image@3x.png" alt="Theme Map image detail before redesign" /><figcaption>Detail (Image view)</figcaption></figure>
+                <figure><img src="./assets/theme-before-map@3x.png" alt="Theme Map map detail before redesign" /><figcaption>Detail (Map view)</figcaption></figure>
+              </div>
+              <span class="issue-number issue-one" tabindex="0" aria-describedby="theme-before-issue-1">1</span>
+              <span class="issue-number issue-two" tabindex="0" aria-describedby="theme-before-issue-2">2</span>
+              <span class="issue-number issue-three" tabindex="0" aria-describedby="theme-before-issue-3">3</span>
+              <span class="issue-number issue-four" tabindex="0" aria-describedby="theme-before-issue-4">4</span>
+              <span class="issue-number issue-five" tabindex="0" aria-describedby="theme-before-issue-5">5</span>
+              <div class="theme-issues">
+                <ol>
+                  <li id="theme-before-issue-1">Highest-traffic cover page with no clear CTA.</li>
+                  <li id="theme-before-issue-2">Frequent navigation to place details instead of the map view.</li>
+                  <li id="theme-before-issue-3">Place information obstructs content images.</li>
+                  <li id="theme-before-issue-4">Weak connection between image and map views.</li>
+                  <li id="theme-before-issue-5">Redundant information across image and map views, with only the visual format differing.</li>
+                </ol>
+              </div>
+            </div>
+            <div class="theme-state theme-after-state" aria-hidden="true">
+              <div class="theme-after-phones">
+                <figure><img src="./assets/theme-after-cover@3x.png" alt="Theme Map cover after redesign" /><figcaption>Cover</figcaption></figure>
+                <figure><img src="./assets/theme-after-image@3x.png" alt="Theme Map image detail after redesign" /><figcaption>Detail (Image view)</figcaption></figure>
+                <figure><img src="./assets/theme-after-map@3x.png" alt="Theme Map map detail after redesign" /><figcaption>Detail (Map view)</figcaption></figure>
+              </div>
+              <span class="issue-number issue-one" tabindex="0" aria-describedby="theme-after-issue-1">1</span>
+              <span class="issue-number issue-two" tabindex="0" aria-describedby="theme-after-issue-2">2</span>
+              <span class="issue-number issue-three" tabindex="0" aria-describedby="theme-after-issue-3">3</span>
+              <span class="issue-number issue-four" tabindex="0" aria-describedby="theme-after-issue-4">4</span>
+              <span class="issue-number issue-five" tabindex="0" aria-describedby="theme-after-issue-5">5</span>
+              <div class="theme-issues">
+                <ol>
+                  <li id="theme-after-issue-1">Added Follow and Save buttons.</li>
+                  <li id="theme-after-issue-2">Enabled saving all places at once with Save All.</li>
+                  <li id="theme-after-issue-3">Replaced the Map View button with links on frequently tapped place names.</li>
+                  <li id="theme-after-issue-4">Integrated the place details panel into the map view so users could check place information directly.</li>
+                  <li id="theme-after-issue-5">Introduced photo markers to visually connect Theme Maps content with places on the map.</li>
+                </ol>
+              </div>
             </div>
           </div>
         </section>
