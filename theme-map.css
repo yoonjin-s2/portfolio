@@ -5,8 +5,8 @@ body { margin: 0; background: #fff; color: #000; }
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: none; }
 .theme-map-body { min-width: 320px; overflow-x: hidden; font-family: "Inter", sans-serif; }
-.theme-stage { position: relative; width: min(100%, 1440px); height: 4000px; margin: 0 auto; overflow: hidden; }
-.theme-canvas { position: absolute; top: 0; left: 0; width: 1440px; height: 4000px; background: #fff; transform: scale(var(--theme-scale)); transform-origin: top left; }
+.theme-stage { position: relative; width: min(100%, 1440px); height: 4080px; margin: 0 auto; overflow: visible; }
+.theme-canvas { position: absolute; top: 0; left: 0; width: 1440px; height: 4080px; background: #fff; transform: scale(var(--theme-scale)); transform-origin: top left; }
 .theme-header { position: absolute; z-index: 20; top: 0; left: 0; display: flex; align-items: flex-start; justify-content: space-between; width: 1440px; height: 80px; padding: 40px 116px 0 120px; background: rgba(255,255,255,.1); font-size: 16px; font-weight: 300; line-height: 19.2px; }
 .theme-header nav { display: flex; gap: 23px; }
 .theme-header > a { font-weight: 400; }
@@ -75,7 +75,7 @@ img { display: block; max-width: none; }
   82% { opacity: 0; transform: scale(1.42); }
 }
 .theme-before-state .issue-one { top: 223px; left: 60px; }.theme-before-state .issue-two { top: 141px; left: 474px; }.theme-before-state .issue-three { top: 381px; left: 344px; }.theme-before-state .issue-four { top: 223px; left: 562px; }.theme-before-state .issue-five { top: 381px; left: 591px; }
-.theme-after-state .issue-one { top: 394px; left: 60px; }.theme-after-state .issue-two { top: 153px; left: 461px; }.theme-after-state .issue-three { top: 394px; left: 311px; }.theme-after-state .issue-four { top: 372px; left: 584px; }.theme-after-state .issue-five { top: 278px; left: 648px; }
+.theme-after-state .issue-one { top: 394px; left: 60px; }.theme-after-state .issue-two { top: 153px; left: 461px; }.theme-after-state .issue-three { top: 394px; left: 311px; }.theme-after-state .issue-four { top: 278px; left: 648px; }.theme-after-state .issue-five { top: 372px; left: 584px; }
 .theme-after-state .issue-number { --issue-color: #00d5e5; --issue-ring: rgba(0,213,229,.46); }
 .theme-issues { position: absolute; top: 201px; left: 836px; width: 322px; font-size: 16px; font-weight: 300; line-height: 25px; }
 .theme-issues::before { position: absolute; top: -37px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: #ff824c; content: ""; }
@@ -107,6 +107,9 @@ img { display: block; max-width: none; }
 .theme-results-card dd { margin: 0; font-family: "Archivo", sans-serif; font-size: 36px; font-weight: 400; line-height: 35px; white-space: nowrap; }
 .theme-results-card img { position: absolute; top: 47px; left: 655px; width: 528px; height: 220px; object-fit: cover; }
 .theme-results-note { position: absolute; top: 3902px; left: 875px; margin: 0; color: #6a6a6a; font-size: 13px; font-weight: 300; line-height: 20px; }
+.theme-footer { position: absolute; top: 4000px; left: 0; display: flex; align-items: center; justify-content: space-between; width: 1440px; height: 80px; padding: 0 120px; background: #f2f2f2; box-shadow: 0 0 0 100vmax #f2f2f2; clip-path: inset(0 -100vmax); color: #646464; }
+.theme-footer em { font-family: "Noto Serif Tamil", Georgia, serif; font-size: 16px; font-weight: 400; }
+.theme-footer a { color: #000; font-size: 16px; font-weight: 600; }
 @media (max-width: 720px) {
   .theme-header { padding-top: 28px; }
 }

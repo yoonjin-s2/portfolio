@@ -55,7 +55,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .package-card .card-visual { background: #f8f7f2; }
 .package-card .card-visual img { object-fit: contain; }
 .linked-card:focus-visible { outline: 4px solid #000; outline-offset: 8px; }
-.home-footer { position: absolute; top: 2757px; left: 0; display: flex; align-items: center; justify-content: space-between; width: 100%; height: 80px; padding: 0 120px; background: #f2f2f2; }
+.home-footer { position: absolute; top: 2757px; left: 0; display: flex; align-items: center; justify-content: space-between; width: 100%; height: 80px; padding: 0 120px; background: #f2f2f2; box-shadow: 0 0 0 100vmax #f2f2f2; clip-path: inset(0 -100vmax); }
 .home-footer p { margin: 0; color: #646464; font-family: "Noto Serif Tamil", serif; font-size: 20px; font-style: italic; font-weight: 400; line-height: normal; }
 .home-footer a { font-size: 20px; font-weight: 600; line-height: normal; }
 
@@ -185,8 +185,8 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .solution-copy { position: absolute; top: 3385px; left: 120px; width: 1199px; margin: 0; font-size: 20px; font-weight: 300; line-height: 35px; }
 .solution-panel { position: absolute; top: 3531px; left: 120px; width: 1200px; height: 600px; max-width: none; object-fit: fill; border-radius: 5px; }
 .detail-label { top: 4292px; }
-.detail-left-render { position: absolute; z-index: 1; top: 4197px; left: 0; width: 1200px; height: 1336px; overflow: visible; }
-.detail-left-render img { display: block; width: 1200px; height: 1336px; max-width: none; object-fit: contain; object-position: left top; }
+.detail-left-render { position: absolute; z-index: 1; top: 4197px; left: -321px; width: 925px; height: 1030px; overflow: visible; }
+.detail-left-render img { display: block; width: 925px; height: 1030px; max-width: none; object-fit: cover; }
 .detail-large-render { position: absolute; top: 4696px; left: 55px; width: 1493px; height: 1148px; max-width: none; object-fit: cover; mix-blend-mode: multiply; }
 .detail-guide, .detail-dot, .charger-callout-line { position: absolute; z-index: 3; max-width: none; }
 .guide-one { top: 4523px; left: 359px; width: 176px; height: 1px; }
