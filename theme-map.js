@@ -22,6 +22,8 @@
   if (!comparison || !beforeTab || !afterTab || !beforeState || !afterState) return;
 
   let selectedState = "before";
+  let autoSwitchTimer = null;
+  let hasAutoSwitched = false;
   const renderComparison = (state) => {
     const isAfter = state === "after";
     comparison.classList.toggle("show-after", isAfter);
@@ -41,4 +43,28 @@
     tab.addEventListener("focus", selectState);
     tab.addEventListener("click", selectState);
   });
+
+  const visibilityObserver = new IntersectionObserver(
+    ([entry]) => {
+      const isFullyVisible = entry.intersectionRatio >= 0.98;
+
+      if (!isFullyVisible) {
+        window.clearTimeout(autoSwitchTimer);
+        autoSwitchTimer = null;
+        return;
+      }
+
+      if (hasAutoSwitched || autoSwitchTimer) return;
+      autoSwitchTimer = window.setTimeout(() => {
+        selectedState = "after";
+        renderComparison(selectedState);
+        hasAutoSwitched = true;
+        autoSwitchTimer = null;
+        visibilityObserver.disconnect();
+      }, 2000);
+    },
+    { threshold: [0, 0.98, 1] },
+  );
+
+  visibilityObserver.observe(comparison);
 })();
