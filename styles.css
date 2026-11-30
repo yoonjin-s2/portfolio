@@ -532,13 +532,9 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .feature-copy-exact h3 { margin: 0 0 18px; font-size: 20px; font-weight: 300; line-height: 30px; }
 .feature-copy-exact p { margin: 0; font-size: 16px; font-weight: 300; line-height: 28px; }
 .feature-one-phone { position: absolute; z-index: 2; top: 72px; left: 954px; width: 211px; height: 581px; overflow: hidden; box-sizing: content-box; border: 5px solid #fff; border-radius: 20px; background: #fff; box-shadow: 0 4px 20px 3px rgba(0,0,0,.15); }
-.feature-one-phone-state { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: fill; image-rendering: auto; opacity: 0; transition: none; }
-.feature-one-phone-state.is-active { opacity: 1; }
-@media (prefers-reduced-motion: reduce) {
-  .feature-one-phone-state { transition: none; }
-}
-.feature-one-range { position: absolute; z-index: 3; left: 1188.5px; width: 1px; background: #6a6a6a; }
-.feature-one-range::before, .feature-one-range::after { position: absolute; left: 50%; width: 3px; height: 3px; border-radius: 50%; background: #6a6a6a; content: ""; transform: translate(-50%, -50%); }
+.feature-one-phone-static { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; image-rendering: auto; }
+.feature-one-range { position: absolute; z-index: 3; left: 1188.75px; width: .5px; background: #919191; }
+.feature-one-range::before, .feature-one-range::after { position: absolute; left: 50%; width: 3px; height: 3px; border-radius: 50%; background: #919191; content: ""; transform: translate(-50%, -50%); }
 .feature-one-range::before { top: 0; }
 .feature-one-range::after { top: 100%; }
 .feature-one-range-content { top: 211px; height: 281px; }
