@@ -34,7 +34,7 @@ img { display: block; max-width: none; }
 .theme-projects ul { position: absolute; z-index: 2; top: 1391px; left: 120px; width: 590px; margin: 0; padding-left: 30px; font-family: "Inter", sans-serif; font-size: 20px; font-weight: 300; line-height: 35px; }
 .theme-projects li { height: 35px; white-space: nowrap; }
 .theme-projects li a, .theme-projects li span { margin-left: 11px; color: #206def; font-family: "Inter", sans-serif; font-size: 15px; font-weight: 700; }
-.theme-projects-diagram { position: absolute; top: 1357px; left: 704px; width: 736px; height: 465px; opacity: .3; mix-blend-mode: multiply; object-fit: contain; }
+.theme-projects-diagram { position: absolute; top: 1357px; left: 704px; width: 596px; height: 465px; opacity: .3; mix-blend-mode: multiply; object-fit: contain; }
 .theme-anchor { position: absolute; left: 0; width: 1px; height: 1px; pointer-events: none; }
 .theme-redesign-anchor { top: 1909px; scroll-margin-top: 80px; }
 .theme-redesign h2 { position: absolute; top: 1909px; left: 120px; margin: 0; font-size: 32px; font-weight: 700; line-height: 25px; }
