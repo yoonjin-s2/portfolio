@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="KakaoMap Theme Map product management case study" />
+    <title>Theme Map · Yoonjin Shin</title>
+    <script src="./analytics.js" defer></script>
+    <script src="./theme-map.js?v=20261130-1" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&amp;family=Inter:wght@300;400;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/css/SpoqaHanSansNeo.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./theme-map.css?v=20261130-1" />
+  </head>
+  <body class="theme-map-body" id="top">
+    <div class="theme-stage">
+      <main class="theme-canvas">
+        <header class="theme-header">
+          <a href="./index.html">YOONJIN SHIN</a>
+          <nav aria-label="Portfolio navigation">
+            <a href="./index.html#projects">All Projects</a>
+            <a href="./assets/CV_YOONJIN_SHIN.pdf" target="_blank" rel="noopener">Resume</a>
+          </nav>
+        </header>
+
+        <section class="theme-hero" aria-labelledby="theme-title">
+          <div class="theme-brand" aria-label="KakaoMap">
+            <img src="./assets/theme-kakaomap-icon.png" alt="" />
+            <img src="./assets/theme-kakaomap-wordmark.png" alt="KakaoMap" />
+          </div>
+          <h1 id="theme-title">Theme Map</h1>
+          <dl class="theme-meta">
+            <div><dt>Role</dt><dd>PM</dd></div>
+            <div><dt>Scope</dt><dd>Product &amp; Project Management · Research 100%</dd></div>
+            <div><dt>Timeline</dt><dd>Oct 2025 - Ongoing</dd></div>
+          </dl>
+          <div class="theme-hero-phones" aria-label="Theme Map application screens">
+            <figure class="theme-phone hero-phone-a"><img src="./assets/n4019-img2060-1.png" alt="Theme Map profile screen" /></figure>
+            <figure class="theme-phone hero-phone-b"><img src="./assets/n4019-img2060-3b.png" alt="Theme Map image detail screen" /></figure>
+            <figure class="theme-phone hero-phone-c"><img src="./assets/n4019-img2061-6c.png" alt="Theme Map map detail screen" /></figure>
+          </div>
+        </section>
+
+        <section class="theme-summary" aria-labelledby="summary-title">
+          <h2 id="summary-title">Summary</h2>
+          <div class="theme-summary-copy">
+            <p>KakaoMap is a mapping service with 16 million monthly active users, approximately one-third of South Korea’s population. I managed Theme Maps, a content service within KakaoMap. Theme Maps allows users to curate and share collections of places around specific themes, such as restaurants and travel itineraries. Users can discover new places through others’ experiences and recommendations, save places to their favorites, and follow accounts that match their interests to receive new content.</p>
+            <p>The goal was to <strong>turn content discovery into place saves and account follows, encouraging ongoing engagement and return visits to the app.</strong></p>
+            <p>Over one year, I delivered N updates, and page views (PV) and unique users (UV) increased by 00% and 00%, respectively. The place save rate through Theme Maps increased by 00%, while account follows grew by 00%.</p>
+          </div>
+        </section>
+
+        <section class="theme-projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Projects</h2>
+          <ul>
+            <li>Theme Map Detail Page Redesign <a href="#redesign">Detail↓</a></li>
+            <li>Theme Map URL Obfuscation</li>
+            <li>Streamlined Theme Map Save Group Selection Flow <span>Detail↓</span></li>
+            <li>Added Location-Specific Title Feature</li>
+            <li>Added Theme Map Push Notification Settings to My Page</li>
+            <li>Separated the Theme Map Tab in My Page <span>Detail↓</span></li>
+            <li>Improved the Final Page of Theme Map <span>Detail↓</span></li>
+            <li>Built an In-App Theme Map Creation Page <span>Detail↓</span></li>
+            <li>Added View Count Display to Theme Maps</li>
+          </ul>
+          <img class="theme-projects-diagram" src="./assets/theme-projects-diagram.png" alt="Theme Map project flow diagrams" />
+        </section>
+
+        <section class="theme-redesign" id="redesign" aria-labelledby="redesign-title">
+          <h2 id="redesign-title">01 Theme Map Detail Page Redesign</h2>
+          <p class="theme-redesign-lead">I led a redesign of the Theme Map content pages shortly after taking ownership of the product, focusing on UX/UI improvements to increase favorites and encourage continuous user exploration, both key OKRs.</p>
+          <div class="theme-redesign-panel">
+            <div class="before-toggle"><strong>BEFORE</strong><span>AFTER</span></div>
+            <div class="theme-before-phones">
+              <figure><img src="./assets/n4019-img2060-1.png" alt="Theme Map cover before redesign" /><figcaption>Cover</figcaption></figure>
+              <figure><img src="./assets/n4019-img2060-3b.png" alt="Theme Map image detail before redesign" /><figcaption>Detail (Image view)</figcaption></figure>
+              <figure><img src="./assets/n4019-img2061-6c.png" alt="Theme Map map detail before redesign" /><figcaption>Detail (Map view)</figcaption></figure>
+            </div>
+            <span class="issue-number issue-one">1</span>
+            <span class="issue-number issue-two">2</span>
+            <span class="issue-number issue-three">3</span>
+            <span class="issue-number issue-four">4</span>
+            <span class="issue-number issue-five">5</span>
+            <div class="theme-issues">
+              <ol>
+                <li>Highest-traffic cover page with no clear CTA.</li>
+                <li>Frequent navigation to place details instead of the map view.</li>
+                <li>Place information obstructs content images.</li>
+                <li>Weak connection between image and map views.</li>
+                <li>Redundant information across image and map views, with only the visual format differing.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="theme-ab" aria-labelledby="ab-title">
+          <h2 id="ab-title">A/B Test</h2>
+          <div class="theme-ab-copy">
+            <p>Users could scroll up or down to explore other content, but this interaction was rarely used. A brief animation that moved the bottom section upward signaled this option, but it appeared only upon entering the page. I felt users could easily forget the cue while reading.</p>
+            <p>I proposed <strong>keeping a preview of the next piece of content visible at the bottom of the screen</strong> and conducted an A/B test. My hypothesis was that this persistent cue would spark curiosity and encourage users to continue exploring.</p>
+            <p>The test showed an <strong>18.06% increase in the conversion rate compared to the control group, equivalent to a 3.55 percentage-point increase in the actual conversion rate</strong>.</p>
+          </div>
+          <div class="theme-ab-visuals">
+            <figure class="ab-a"><figcaption>A. Full-screen view</figcaption><img src="./assets/theme-ab-fullscreen.png" alt="Full-screen control version" /></figure>
+            <figure class="ab-b"><figcaption>B. Next content preview</figcaption><img src="./assets/theme-ab-preview.png" alt="Next-content-preview test version" /></figure>
+            <p>Random Assignment (50:50 Split)<br />Testing Duration: 2 Months</p>
+          </div>
+        </section>
+
+        <section class="theme-results" aria-labelledby="results-title">
+          <h2 id="results-title">Results</h2>
+          <div class="theme-results-card">
+            <dl>
+              <div><dt>Page Entry PV</dt><dd>+24.6%</dd></div>
+              <div><dt>Avg. Favorite Clicks per User</dt><dd>+31.8%</dd></div>
+              <div><dt>Favorite Clicks PV</dt><dd>+43.5%</dd></div>
+              <div><dt>Page Entry-to-Favorite Click Conversion Rate</dt><dd>+25.1% (+1.33%p)</dd></div>
+            </dl>
+            <img src="./assets/theme-results-chart.png" alt="Theme Map result trend chart" />
+          </div>
+          <p class="theme-results-note">Comparison of data from the two months before and after the release</p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
