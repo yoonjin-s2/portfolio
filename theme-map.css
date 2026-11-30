@@ -27,11 +27,11 @@ img { display: block; max-width: none; }
 .hero-phone-c { top: 231px; left: 1099px; width: 221px; height: 480px; }
 .theme-summary h2, .theme-projects h2, .theme-ab h2, .theme-results h2 { position: absolute; left: 120px; margin: 0; font-size: 15px; font-weight: 700; line-height: 25px; }
 .theme-summary h2 { top: 950px; }
-.theme-summary-copy { position: absolute; top: 993px; left: 120px; width: 1200px; font-family: "Spoqa Han Sans Neo", sans-serif; font-size: 20px; font-weight: 300; line-height: 35px; }
+.theme-summary-copy { position: absolute; top: 993px; left: 120px; width: 1200px; font-family: "Inter", sans-serif; font-size: 20px; font-weight: 300; line-height: 35px; }
 .theme-summary-copy p { margin: 0; }
 .theme-summary-copy strong { font-weight: 700; }
 .theme-projects h2 { top: 1353px; }
-.theme-projects ul { position: absolute; z-index: 2; top: 1391px; left: 120px; width: 590px; margin: 0; padding-left: 30px; font-family: "Spoqa Han Sans Neo", sans-serif; font-size: 20px; font-weight: 300; line-height: 35px; }
+.theme-projects ul { position: absolute; z-index: 2; top: 1391px; left: 120px; width: 590px; margin: 0; padding-left: 30px; font-family: "Inter", sans-serif; font-size: 20px; font-weight: 300; line-height: 35px; }
 .theme-projects li { height: 35px; white-space: nowrap; }
 .theme-projects li a, .theme-projects li span { margin-left: 11px; color: #206def; font-family: "Inter", sans-serif; font-size: 15px; font-weight: 700; }
 .theme-projects-diagram { position: absolute; top: 1357px; left: 704px; width: 736px; height: 465px; opacity: .3; mix-blend-mode: multiply; object-fit: contain; }
@@ -43,10 +43,11 @@ img { display: block; max-width: none; }
 .before-toggle { position: absolute; z-index: 10; top: 65px; left: 91px; display: flex; gap: 26px; align-items: flex-start; font-size: 16px; line-height: normal; }
 .comparison-tab { appearance: none; margin: 0; padding: 0 0 5px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #000; font: inherit; cursor: pointer; opacity: .5; }
 .comparison-tab:is(:hover,:focus-visible), .theme-redesign-panel:not(.show-after) .before-tab, .theme-redesign-panel.show-after .after-tab { border-bottom-color: #000; font-weight: 700; opacity: 1; outline: none; }
-.theme-state { position: absolute; inset: 0; transition: opacity .24s ease; }
+.theme-state { position: absolute; inset: 0; transition: opacity .55s ease-in-out, visibility 0s linear .55s; }
+.theme-before-state { visibility: visible; opacity: 1; pointer-events: auto; transition-delay: 0s; }
 .theme-after-state { visibility: hidden; opacity: 0; pointer-events: none; }
-.theme-redesign-panel.show-after .theme-before-state { visibility: hidden; opacity: 0; pointer-events: none; }
-.theme-redesign-panel.show-after .theme-after-state { visibility: visible; opacity: 1; pointer-events: auto; }
+.theme-redesign-panel.show-after .theme-before-state { visibility: hidden; opacity: 0; pointer-events: none; transition-delay: 0s, .55s; }
+.theme-redesign-panel.show-after .theme-after-state { visibility: visible; opacity: 1; pointer-events: auto; transition-delay: 0s; }
 .theme-before-phones figure, .theme-after-phones figure { position: absolute; width: 210px; height: 457px; margin: 0; overflow: visible; }
 .theme-before-phones figure { top: 134px; }
 .theme-before-phones figure:nth-child(1) { left: 74px; }
@@ -98,4 +99,7 @@ img { display: block; max-width: none; }
 @media (max-width: 720px) {
   .theme-header { padding-top: 28px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .theme-state { transition-duration: .01ms; }
+}
