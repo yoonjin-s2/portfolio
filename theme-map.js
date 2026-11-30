@@ -32,13 +32,13 @@
   };
 
   [[beforeTab, "before"], [afterTab, "after"]].forEach(([tab, state]) => {
-    tab.addEventListener("pointerenter", () => renderComparison(state));
-    tab.addEventListener("pointerleave", () => renderComparison(selectedState));
-    tab.addEventListener("focus", () => renderComparison(state));
-    tab.addEventListener("blur", () => renderComparison(selectedState));
-    tab.addEventListener("click", () => {
+    const selectState = () => {
       selectedState = state;
       renderComparison(selectedState);
-    });
+    };
+
+    tab.addEventListener("pointerenter", selectState);
+    tab.addEventListener("focus", selectState);
+    tab.addEventListener("click", selectState);
   });
 })();
