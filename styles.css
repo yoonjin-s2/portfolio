@@ -36,9 +36,12 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .search-card .card-visual { background: #363636; }
 .search-phone { position: absolute; top: 49px; left: 217px; width: 148px; height: 321px; overflow: hidden; border: 3px solid #fff; border-radius: 20px; box-shadow: 0 4px 20px 3px rgba(0,0,0,.15); }
 .search-phone img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
-.luggage-card .card-visual { background: linear-gradient(180deg, #fbfbfb 46.519%, #f3f3f3 100%); }
+.luggage-card .card-visual {
+  background:
+    linear-gradient(180deg, rgba(217,217,217,0) 0%, rgba(217,217,217,.2) 68.75%, rgba(217,217,217,.5) 70.833%, rgba(217,217,217,0) 81.771%, rgba(217,217,217,0) 100%),
+    linear-gradient(180deg, #fbfbfb 46.519%, #f3f3f3 100%);
+}
 .luggage-card .card-visual > img { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: center; transform: translateX(-22%); transform-origin: center; }
-.luggage-card .card-visual::after { position: absolute; z-index: 0; inset: 0; background: linear-gradient(180deg, rgba(217,217,217,0) 0%, rgba(217,217,217,.2) 68.75%, rgba(217,217,217,.5) 70.833%, rgba(217,217,217,0) 81.771%, rgba(217,217,217,0) 100%); content: ""; pointer-events: none; }
 .project-card h2, .project-card p { margin: 0; font-size: 20px; line-height: normal; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .project-card h2 { margin-top: 30px; font-weight: 700; }
 .project-card p { margin-top: 8px; font-weight: 300; }
