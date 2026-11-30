@@ -8,11 +8,12 @@
     <script src="./analytics.js" defer></script>
     <script src="./header-scroll.js?v=2" defer></script>
     <script src="./luggage-reveal.js?v=1" defer></script>
+    <script src="./luggage-solution-motion.js?v=1" defer></script>
     <link rel="preload" as="image" href="./assets/n4030-hero-figma-ai1.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif+Tamil:ital,wght@1,400&amp;display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css?v=luggeasy-figma-position-3" />
+    <link rel="stylesheet" href="./styles.css?v=luggeasy-roller-motion-4" />
   </head>
   <body class="luggage-body">
     <header class="detail-header is-at-top" data-scroll-header>
@@ -86,7 +87,12 @@
 
         <h2 class="lugg-label solution-label">Solution</h2>
         <p class="solution-copy">Three modules beneath the luggage combine their readings to measure its total weight. Users set a target weight using the roller on the master module. When this weight is reached, light from beneath the luggage provides a visible alert without a smartphone or another external device.</p>
-        <img class="solution-panel" src="./assets/n4030-solution-panel.png" alt="Four-step LuggEasy Scale product usage overview" />
+        <div class="solution-panel solution-motion">
+          <img class="solution-panel-image" src="./assets/n4030-solution-panel@4x.png" alt="Four-step LuggEasy Scale product usage overview" />
+          <span class="solution-thumb-motion" aria-hidden="true"></span>
+          <span class="solution-roller-motion" aria-hidden="true"></span>
+          <span class="solution-weight-display" aria-hidden="true"><span>22.0<small>kg</small></span><span>22.5<small>kg</small></span><span>23.0<small>kg</small></span></span>
+        </div>
 
         <h2 class="lugg-label detail-label">Key features</h2>
         <div class="detail-left-render"><img src="./assets/luggage-front-full.png" alt="LuggEasy Scale front product detail" /></div>
