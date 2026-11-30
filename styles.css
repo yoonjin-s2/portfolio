@@ -94,7 +94,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .luggage-body { overflow-x: hidden; background: #fff; }
 .luggage-viewport { --lugg-scale: min(1, calc(100vw / 1440px)); position: relative; isolation: isolate; width: min(100%, 1440px); height: calc(7052px * var(--lugg-scale)); margin: 0 auto; overflow: visible; background: #fff; }
 .luggage-viewport::before, .luggage-viewport::after { position: absolute; z-index: -1; left: 50%; width: 100vw; content: ""; transform: translateX(-50%); pointer-events: none; }
-.luggage-viewport::before { top: 0; height: calc(900px * var(--lugg-scale)); background: linear-gradient(180deg, #fbfbfb 0 46.519%, #f3f3f3 100%); }
+.luggage-viewport::before { top: 0; height: calc(900px * var(--lugg-scale)); background: linear-gradient(180deg, transparent 0%, rgba(217,217,217,.2) 68.75%, rgba(217,217,217,.5) 70.833%, transparent 81.771%), linear-gradient(180deg, #fbfbfb 0 46.519%, #f3f3f3 100%); }
 .luggage-viewport::after { top: calc(6972px * var(--lugg-scale)); height: calc(80px * var(--lugg-scale)); background: #f2f2f2; }
 .luggage-stage { position: absolute; top: 0; left: 0; width: 1440px; height: 7052px; overflow: hidden; transform: scale(var(--lugg-scale)); transform-origin: left top; color: #000; background: #fff; font-family: "Inter", sans-serif; font-weight: 300; }
 .lugg-hero-bg { position: absolute; top: 0; left: 0; width: 1440px; height: 900px; background: linear-gradient(180deg, #fbfbfb 0 46.519%, #f3f3f3 100%); }
