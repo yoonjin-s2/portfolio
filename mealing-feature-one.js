@@ -1,8 +1,8 @@
 (() => {
-  const rotator = document.querySelector("[data-feature-one-rotator]");
+  const rotator = document.querySelector("[data-feature-one-overlay-rotator]");
   if (!rotator) return;
 
-  const states = [...rotator.querySelectorAll(".feature-one-phone-state")];
+  const states = [...rotator.querySelectorAll(".feature-one-overlay")];
   if (states.length < 2) return;
 
   let activeIndex = 0;
@@ -13,7 +13,7 @@
     states.forEach((state, stateIndex) => {
       state.classList.toggle("is-active", stateIndex === activeIndex);
     });
-    rotator.dataset.featureOneState = String(activeIndex);
+    rotator.dataset.featureOneOverlayState = String(activeIndex);
   };
 
   const stop = () => {
@@ -23,7 +23,7 @@
 
   const start = () => {
     stop();
-    timer = window.setInterval(() => show(activeIndex + 1), 2000);
+    timer = window.setInterval(() => show(activeIndex + 1), 1000);
   };
 
   document.addEventListener("visibilitychange", () => {
