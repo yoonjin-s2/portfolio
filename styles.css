@@ -185,7 +185,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .solution-copy { position: absolute; top: 3385px; left: 120px; width: 1199px; margin: 0; font-size: 20px; font-weight: 300; line-height: 35px; }
 .solution-panel { position: absolute; top: 3531px; left: 120px; width: 1200px; height: 600px; max-width: none; object-fit: cover; border-radius: 5px; }
 .detail-label { top: 4292px; }
-.detail-left-render { position: absolute; z-index: 1; top: 4197px; left: 0; width: 925px; height: 1030px; overflow: hidden; }
+.detail-left-render { position: absolute; z-index: 1; top: 4197px; left: 0; width: 925px; height: 1030px; overflow: visible; }
 .detail-left-render img { position: absolute; inset: 0; display: block; width: 925px; height: 1030px; max-width: none; object-fit: cover; }
 .detail-large-render { position: absolute; top: 4696px; left: 55px; width: 1493px; height: 1148px; max-width: none; object-fit: cover; mix-blend-mode: multiply; }
 .detail-guide, .detail-dot, .charger-callout-line { position: absolute; z-index: 3; max-width: none; }
