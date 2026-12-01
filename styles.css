@@ -185,24 +185,24 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .solution-copy { position: absolute; top: 3385px; left: 120px; width: 1199px; margin: 0; font-size: 20px; font-weight: 300; line-height: 35px; }
 .solution-panel { position: absolute; top: 3531px; left: 120px; width: 1200px; height: 600px; max-width: none; object-fit: cover; border-radius: 5px; }
 .detail-label { top: 4292px; }
-.detail-left-render { position: absolute; z-index: 1; top: 4197px; left: -321px; width: 925px; height: 1030px; overflow: hidden; }
-.detail-left-render img { display: block; width: 925px; height: 1030px; max-width: none; object-fit: cover; }
+.detail-left-render { position: absolute; z-index: 1; top: 4197px; left: 0; width: 604px; height: 672px; overflow: visible; }
+.detail-left-render img { display: block; width: 604px; height: 672px; max-width: none; object-fit: contain; }
 .detail-large-render { position: absolute; top: 4696px; left: 55px; width: 1493px; height: 1148px; max-width: none; object-fit: cover; mix-blend-mode: multiply; }
 .detail-guide, .detail-dot, .charger-callout-line { position: absolute; z-index: 3; max-width: none; }
-.guide-one { top: 4523px; left: 359px; width: 176px; height: 1px; }
-.guide-two { top: 4810px; left: 467px; width: 68px; height: 1px; }
-.guide-three { top: 4646px; left: 207px; width: 328px; height: 1px; }
+.guide-one { top: 4523px; left: 529px; width: 79px; height: 1px; }
+.guide-two { top: 4810px; left: 529px; width: 79px; height: 1px; }
+.guide-three { top: 4646px; left: 429px; width: 179px; height: 1px; }
 .detail-dot { width: 18px; height: 18px; }
-.dot-one { top: 4514px; left: 350px; }
-.dot-two { top: 4801px; left: 458px; }
-.dot-three { top: 4637px; left: 198px; }
+.dot-one { top: 4514px; left: 520px; }
+.dot-two { top: 4801px; left: 520px; }
+.dot-three { top: 4637px; left: 420px; }
 .error-dot { top: 5502px; left: 1085px; }
 .detail-copy { position: absolute; color: #949494; font-size: 16px; font-weight: 300; line-height: 23px; }
 .detail-copy h3 { margin: 0; color: #000; font-size: 20px; font-weight: 300; line-height: normal; }
 .detail-copy p { margin: 0; line-height: 23px; }
-.placement-copy { top: 4510px; left: 577px; width: 743px; }.placement-copy p { margin-top: 8px; }
-.portable-copy { top: 4637px; left: 577px; width: 743px; }.portable-copy p { margin-top: 8px; line-height: 28px; }
-.light-copy { top: 4795px; left: 574px; width: 746px; }.light-copy p { margin-top: 8px; line-height: 28px; }
+.placement-copy { top: 4510px; left: 650px; width: 670px; }.placement-copy p { margin-top: 8px; }
+.portable-copy { top: 4637px; left: 650px; width: 670px; }.portable-copy p { margin-top: 8px; line-height: 28px; }
+.light-copy { top: 4795px; left: 647px; width: 673px; }.light-copy p { margin-top: 8px; line-height: 28px; }
 .charger-fade { position: absolute; z-index: 2; top: 5242px; left: 287px; width: 248px; height: 602px; background: linear-gradient(-90deg, rgba(255,255,255,0) 0%, #fff 86.058%); }
 .charger-callout-line { top: 5512px; left: 531px; width: 563px; height: 49px; }
 .error-copy { z-index: 4; top: 5549px; left: 185px; width: 336px; font-size: 16px; line-height: 23px; }.error-copy p { margin-top: 8px; }
