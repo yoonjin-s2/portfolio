@@ -215,7 +215,6 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .lugg-reveal { opacity: 0; transform: translateY(18px); transition: opacity 1.05s cubic-bezier(.2,.65,.3,1), transform 1.05s cubic-bezier(.2,.65,.3,1); will-change: opacity, transform; }
 .lugg-reveal.is-visible { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) { .lugg-reveal { opacity: 1; transform: none; transition: none; } }
-@media (min-width: 1441px) { .detail-left-render { left: max(-150px, calc((1440px - 100vw) / 2)); } }
 
 .meal-reveal { opacity: 0; transform: translateY(18px); transition: opacity 1.05s cubic-bezier(.2,.65,.3,1), transform 1.05s cubic-bezier(.2,.65,.3,1); will-change: opacity, transform; }
 .meal-reveal.is-visible { opacity: 1; transform: translateY(0); }
