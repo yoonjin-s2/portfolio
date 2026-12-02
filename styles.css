@@ -163,7 +163,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .dimension-arrow.horizontal { top: 14px; left: 2px; width: 169px; height: 6px; }
 .dimension-arrow.vertical { top: 81px; left: 123px; width: 122px; height: 6px; transform: rotate(90deg); }
 .dim-width { position: absolute; top: -12px; left: 70px; font-size: 15px; }
-.dim-height { position: absolute; top: 66px; left: 187px; font-size: 15px; }
+.dim-height { position: absolute; top: 66px; left: 187px; font-size: 15px; white-space: nowrap; }
 .dimension-diagram small { position: absolute; top: 166px; left: 87px; color: #8f8f8f; font-size: 10px; font-weight: 400; line-height: 13px; text-align: center; white-space: nowrap; transform: translateX(-50%); }
 .airline-note { position: absolute; top: 2305px; left: 831px; margin: 0; color: #8f8f8f; font-size: 10px; font-weight: 400; line-height: 13px; text-align: center; white-space: nowrap; transform: translateX(-50%); }
 .research-gallery figure { position: absolute; margin: 0; overflow: hidden; border-radius: 5px; }
@@ -340,7 +340,7 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .meal-research-copy { position: absolute; left: 120px; width: 373px; color: #949494; font-size: 16px; font-weight: 300; }
 .meal-research-copy p { margin: 0; }
 .meal-research-copy .research-intro { width: 373px; color: #202020; font-size: 20px; font-weight: 300; line-height: 35px; }
-.meal-research-copy .research-body { position: absolute; left: 0; width: 363px; font-size: 16px; font-weight: 300; line-height: 28px; }
+.meal-research-copy .research-body { position: absolute; left: 0; width: 363px; color: #000; font-size: 16px; font-weight: 300; line-height: 28px; }
 .meal-research-copy .research-body p { margin: 0 0 28px; }
 .meal-research-copy .research-body p:last-child { margin-bottom: 0; }
 .consumer-copy { top: 43px; }
