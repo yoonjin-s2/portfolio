@@ -6,15 +6,16 @@
     <meta name="description" content="KakaoMap Theme Map product management case study" />
     <title>Theme Map · Yoonjin Shin</title>
     <script src="./analytics.js" defer></script>
-    <script src="./theme-map.js?v=20261201-4" defer></script>
+    <script src="./theme-map.js?v=20261202-1" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&amp;family=Inter:wght@300;400;700&amp;family=Noto+Serif+Tamil:ital,wght@1,400&amp;display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./theme-map.css?v=20261201-6" />
+    <link rel="stylesheet" href="./theme-map.css?v=20261202-1" />
   </head>
   <body class="theme-map-body" id="top">
     <div class="theme-stage">
       <main class="theme-canvas">
+        <div class="theme-summary-band" aria-hidden="true"></div>
         <header class="theme-header">
           <a href="./index.html">YOONJIN SHIN</a>
           <nav aria-label="Portfolio navigation">
@@ -55,12 +56,12 @@
           <ul>
             <li>Theme Map Detail Page Redesign <a href="#redesign-anchor">Detail↓</a></li>
             <li>Theme Map URL Obfuscation</li>
-            <li>Streamlined Theme Map Save Group Selection Flow <span>Detail↓</span></li>
+            <li>Streamlined Save Group Selection Flow <a href="#save-flow">Detail↓</a></li>
             <li>Added Location-Specific Title Feature</li>
             <li>Added Theme Map Push Notification Settings to My Page</li>
-            <li>Separated the Theme Map Tab in My Page <span>Detail↓</span></li>
-            <li>Improved the Final Page of Theme Map <span>Detail↓</span></li>
-            <li>Built an In-App Theme Map Creation Page <span>Detail↓</span></li>
+            <li>Separated the Theme Map Tab in My Page</li>
+            <li>Improved the Final Page of Theme Map <a href="#final-page">Detail↓</a></li>
+            <li>Built an In-App Theme Map Creation Page</li>
             <li>Added View Count Display to Theme Maps</li>
           </ul>
           <img class="theme-projects-diagram" src="./assets/theme-projects-diagram.png?v=4" alt="Theme Map project flow diagrams" />
@@ -138,14 +139,85 @@
           <h2 id="results-title">Results</h2>
           <div class="theme-results-card">
             <dl>
-              <div><dt>Page Entry PV</dt><dd>+24.6%</dd></div>
-              <div><dt>Avg. Favorite Clicks per User</dt><dd>+31.8%</dd></div>
-              <div><dt>Favorite Clicks PV</dt><dd>+43.5%</dd></div>
-              <div><dt>Page Entry-to-Favorite Click Conversion Rate</dt><dd>+25.1% (+1.33%p)</dd></div>
+              <div><dt>Page views</dt><dd>+24.6%</dd></div>
+              <div><dt>Save clicks per user</dt><dd>+31.8%</dd></div>
+              <div><dt>Total Save clicks</dt><dd>+43.5%</dd></div>
+              <div><dt>Save click conversion rate</dt><dd>+25.1% (+1.33%p)</dd></div>
             </dl>
-            <img src="./assets/theme-results-chart.png" alt="Theme Map result trend chart" />
+            <img src="./assets/theme-results-chart-large.png" alt="Theme Map result trend chart" />
           </div>
           <p class="theme-results-note">Weekly metrics tracked over the two months before and after the release</p>
+        </section>
+
+        <section class="theme-save-flow" id="save-flow" aria-labelledby="save-flow-title">
+          <h2 id="save-flow-title">02 Streamlined Save Group Selection Flow</h2>
+          <p>Analyzing user behavior revealed that users saved places to the same Favorites group as their previous save approximately 82% of the time in Theme Maps. I hypothesized that this pattern occurred because each Theme Map brings together places in similar categories. Based on this insight, I aimed to streamline the save flow by allowing users to save directly to their most recently selected Favorites group, reducing the need to repeatedly select a group.</p>
+          <div class="theme-save-panel">
+            <strong class="save-label save-before-label">BEFORE</strong>
+            <strong class="save-label save-after-label">AFTER</strong>
+            <div class="save-row save-before-row">
+              <figure><img src="./assets/theme-save-2172.png" alt="Theme Map initial save step" /></figure>
+              <figure><img src="./assets/theme-save-2177.png" alt="Theme Map save group selection" /></figure>
+              <figure><img src="./assets/theme-save-2174.png" alt="Theme Map save confirmation" /></figure>
+              <figure><img src="./assets/theme-save-2176.png" alt="Theme Map saved state" /></figure>
+              <figure><img src="./assets/theme-save-2173.png" alt="Theme Map group edit state" /></figure>
+              <figure><img src="./assets/theme-save-2178-1.png" alt="Theme Map save snackbar" /></figure>
+              <figure><img src="./assets/theme-save-2178-3.png" alt="Theme Map save completion" /></figure>
+            </div>
+            <div class="save-row save-after-row">
+              <figure><img src="./assets/theme-save-2172.png" alt="Theme Map initial save step" /></figure>
+              <figure><img src="./assets/theme-save-2177.png" alt="Theme Map direct save action" /></figure>
+              <figure><img src="./assets/theme-save-2174.png" alt="Theme Map direct save confirmation" /></figure>
+              <figure><img src="./assets/theme-save-2176.png" alt="Theme Map saved state" /></figure>
+              <figure><img src="./assets/theme-save-2178-2.png" alt="Theme Map shorter save flow" /></figure>
+            </div>
+            <span class="save-connector before-connector" aria-hidden="true"></span>
+            <span class="save-connector after-connector" aria-hidden="true"></span>
+            <span class="save-flow-emphasis" aria-hidden="true"></span>
+            <p class="save-caption initial-caption">Initial group selection</p>
+            <div class="save-caption shorter-caption"><p>Shorter save flow after the initial group selection</p><small>(To change groups, users can tap the button in the snackbar that appears after saving.)</small></div>
+          </div>
+        </section>
+
+        <section class="theme-save-results" aria-labelledby="save-results-title">
+          <h2 id="save-results-title">Results</h2>
+          <div class="theme-compact-results">
+            <dl>
+              <div><dt>Users clicking Save</dt><dd>+58.5%</dd></div>
+              <div><dt>Total Save clicks</dt><dd>+63.6%</dd></div>
+              <div><dt>Save clicks per user</dt><dd>+3.2%</dd></div>
+            </dl>
+            <img src="./assets/theme-results-chart-compact.png" alt="Save result trend chart" />
+          </div>
+          <p>Weekly metrics tracked over the two months before and after the release</p>
+        </section>
+
+        <section class="theme-final-page" id="final-page" aria-labelledby="final-page-title">
+          <h2 id="final-page-title">03 Improved the Final Page of Theme Map</h2>
+          <p class="theme-final-copy">The final page of each Theme Map displayed the featured places again to encourage users to save them. However, few saves occurred on this page. User behavior showed that users were already saving from the cover or while reading the content. I hypothesized that users who finished reading were likely to have enjoyed the content. I therefore aimed to turn the final page into an opportunity to follow the creator and explore more content.<br /><br />For users who had not yet followed the creator, I highlighted the creator’s profile and displayed other content from the same account. For existing followers, I recommended content similar to what they had just viewed to encourage further exploration.</p>
+          <div class="theme-final-panel">
+            <strong class="final-before-label">BEFORE</strong>
+            <strong class="final-after-label">AFTER</strong>
+            <figure class="final-phone final-cover"><img src="./assets/theme-before-cover@3x.png" alt="Theme Map final page before improvement" /></figure>
+            <figure class="final-phone final-image"><img src="./assets/theme-before-image@3x.png" alt="Improved final page image view" /><figcaption>Detail (Image view)</figcaption></figure>
+            <figure class="final-phone final-map"><img src="./assets/theme-before-map@3x.png" alt="Improved final page map view" /><figcaption>Detail (Map view)</figcaption></figure>
+            <span class="final-number final-one">1</span><span class="final-number final-two">2</span><span class="final-number final-three">3</span>
+            <div class="final-note final-note-one"><span aria-hidden="true"></span><ol><li>The final page repeated content users had already seen, while the Follow button was hard to notice.</li></ol></div>
+            <div class="final-note final-note-two"><span aria-hidden="true"></span><ol start="2"><li>A creator-focused page that highlights the Follow CTA and content from the same account.</li><li>For existing followers, the page recommends similar content from creators they do not yet follow, helping them discover new content and accounts.</li></ol></div>
+          </div>
+        </section>
+
+        <section class="theme-follow-results" aria-labelledby="follow-results-title">
+          <h2 id="follow-results-title">Results</h2>
+          <div class="theme-compact-results">
+            <dl>
+              <div><dt>Users clicking Follow</dt><dd>+92.3%</dd></div>
+              <div><dt>Total Follow clicks</dt><dd>+102.2%</dd></div>
+              <div><dt>Follow clicks per user</dt><dd>+5.1%</dd></div>
+            </dl>
+            <img src="./assets/theme-results-chart-compact.png" alt="Follow result trend chart" />
+          </div>
+          <p>Weekly metrics tracked over the two months before and after the release</p>
         </section>
         <footer class="theme-footer"><em>Understanding people. Designing experiences. Building products.</em><a href="./index.html">Home</a></footer>
       </main>
