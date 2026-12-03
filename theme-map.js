@@ -3,7 +3,7 @@
   if (!stage) return;
 
   const designWidth = 1440;
-  const designHeight = 7369;
+  const designHeight = 7492;
 
   const resize = () => {
     const scale = Math.min(1, window.innerWidth / designWidth);
