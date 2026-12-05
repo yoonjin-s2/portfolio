@@ -607,6 +607,27 @@ img { display: block; max-width: 100%; -webkit-user-drag: none; user-select: non
 .feature-device-viewport { position: absolute; inset: 5px; overflow: hidden; border-radius: 17px; background: #fff; }
 .feature-device-exact { position: absolute; top: -5px; left: -5px; display: block; width: calc(100% + 10px); height: calc(100% + 10px); max-width: none; object-fit: fill; image-rendering: auto; }
 .feature-device-toolbar-exact { position: absolute; z-index: 2; bottom: 0; left: 0; display: block; width: 100%; height: auto; max-width: none; image-rendering: auto; }
+.editor-flow { position: absolute; z-index: 3; inset: 0; pointer-events: none; }
+.editor-flow::before { position: absolute; top: 270px; left: 4px; width: 83px; height: 39px; background: #fff; content: ""; }
+.editor-flow-text { position: absolute; top: 272px; left: 3px; z-index: 1; display: flex; align-items: baseline; margin: 0; color: #000; font-family: "Inter", sans-serif; font-size: 10px; font-weight: 400; line-height: normal; white-space: pre; }
+.editor-flow-text strong { font-weight: 700; }
+.editor-flow-caret { display: inline-block; width: 1px; height: 11px; margin-left: 1px; background: #111; animation: editor-caret-blink 700ms steps(1, jump-end) infinite; }
+.editor-flow.is-complete .editor-flow-caret { opacity: 0; animation: none; }
+.editor-flow-toolbar { position: absolute; top: 326px; left: 0; z-index: 2; display: flex; align-items: center; gap: 4px; width: 100%; height: 34px; padding: 0 4px; box-sizing: border-box; background: #fff; }
+.editor-flow-tool { display: flex; align-items: center; justify-content: center; height: 23px; box-sizing: border-box; border: 1.2px solid #a20032; border-radius: 8px; background: #fff; color: #a20032; font-family: "Roboto", "Inter", sans-serif; font-size: 13px; font-weight: 400; line-height: 1; white-space: nowrap; }
+.editor-flow-tool i { margin-right: 3px; font-size: 12px; font-style: normal; line-height: 1; }
+.editor-flow-tool-photo { width: 62px; }
+.editor-flow-tool-recipe { width: 71px; }
+.editor-flow-weight { position: relative; width: 55px; }
+.editor-flow-weight b { margin-right: 2px; font-size: 14px; font-weight: 700; }
+.editor-flow-weight::after { position: absolute; z-index: 1; top: 50%; left: 50%; width: 38px; height: 38px; border-radius: 50%; background: rgba(20, 190, 190, .34); content: ""; opacity: 0; transform: translate(-50%, -50%) scale(.62); }
+.editor-flow-weight.is-pressed::after { animation: editor-weight-press 420ms ease-out both; }
+@keyframes editor-caret-blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+@keyframes editor-weight-press { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.62); } 28% { opacity: 1; transform: translate(-50%, -50%) scale(1); } 100% { opacity: .72; transform: translate(-50%, -50%) scale(.88); } }
+@media (prefers-reduced-motion: reduce) {
+  .editor-flow-caret,
+  .editor-flow-weight.is-pressed::after { animation: none; }
+}
 .feature-three-panel .feature-device { left: 175px; }
 .feature-four-panel .feature-device { left: 146px; }
 .feature-device-screen { position: absolute; top: 1.64px; left: 1px; width: 226.58px; height: 579.95px; overflow: hidden; border-radius: 15px; background: #fff; }
