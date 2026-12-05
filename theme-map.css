@@ -163,6 +163,10 @@ img { display: block; max-width: none; }
 .theme-final-panel { position: absolute; top: 6234px; left: 120px; width: 1200px; height: 697px; overflow: hidden; border-radius: 21px; background: #f6f6f6; }
 .final-before-label, .final-after-label { position: absolute; z-index: 3; top: 66px; font-size: 16px; line-height: normal; }
 .final-before-label { left: 69px; }.final-after-label { left: 320px; }
+.final-label-line { position: absolute; z-index: 3; top: 77px; height: 1px; background: #000; }
+.final-label-line::after { position: absolute; top: -2px; right: -3px; width: 5px; height: 5px; border-radius: 50%; background: #000; content: ""; }
+.final-before-line { left: 144px; width: 135px; }
+.final-after-line { left: 389px; width: 371px; }
 .final-phone { position: absolute; top: 134px; width: 210px; height: 457px; margin: 0; }
 .final-phone img { position: absolute; top: -27px; left: -27px; width: 264px; height: 511px; object-fit: contain; }
 .final-cover { left: 69px; }.final-image { left: 320px; }.final-map { left: 550px; }
