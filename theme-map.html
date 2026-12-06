@@ -6,11 +6,12 @@
     <meta name="description" content="KakaoMap Theme Map product management case study" />
     <title>Theme Map · Yoonjin Shin</title>
     <script src="./analytics.js" defer></script>
-    <script src="./theme-map.js?v=20261203-1" defer></script>
+    <script src="./theme-map.js?v=20261207-5" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&amp;family=Inter:wght@300;400;600;700&amp;family=Noto+Serif+Tamil:ital,wght@1,400&amp;display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./theme-map.css?v=20261205-1" />
+    <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&amp;family=Inter:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./theme-map.css?v=20261207-25" />
   </head>
   <body class="theme-map-body" id="top">
     <div class="theme-stage">
@@ -60,7 +61,7 @@
             <li>Added Theme Map Push Notification Settings to My Page</li>
             <li>Separated the Theme Map Tab in My Page</li>
             <li>Improved the Final Page of Theme Map <a href="#final-page-anchor">View details ↓</a></li>
-            <li>Built an In-App Theme Map Creation Page</li>
+            <li>Built an In-App Theme Map Creation Page <a href="#creation-page-anchor">View details ↓</a></li>
             <li>Added View Count Display to Theme Maps</li>
           </ul>
           <img class="theme-projects-diagram" src="./assets/theme-projects-diagram.png?v=4" alt="Theme Map project flow diagrams" />
@@ -111,7 +112,7 @@
                 <ol>
                   <li id="theme-after-issue-1">Added Follow and Save buttons.</li>
                   <li id="theme-after-issue-2">Enabled saving all places at once with Save All.</li>
-                  <li id="theme-after-issue-3">Replaced the Map View button with links on frequently tapped place names.</li>
+                  <li id="theme-after-issue-3">Updated the UI to make images more prominent and replaced the Map View button with links on frequently tapped place names.</li>
                   <li id="theme-after-issue-4">Introduced photo markers to visually connect Theme Maps content with places on the map.</li>
                   <li id="theme-after-issue-5">Integrated the place details panel into the map view so users could check place information directly.</li>
                 </ol>
@@ -211,9 +212,9 @@
             <strong class="final-after-label">AFTER</strong>
             <span class="final-label-line final-before-line" aria-hidden="true"></span>
             <span class="final-label-line final-after-line" aria-hidden="true"></span>
-            <figure class="final-phone final-cover"><img src="./assets/theme-before-cover@3x.png" alt="Theme Map final page before improvement" /></figure>
-            <figure class="final-phone final-image"><img src="./assets/theme-before-image@3x.png" alt="Improved final page image view" /><figcaption>Detail (Image view)</figcaption></figure>
-            <figure class="final-phone final-map"><img src="./assets/theme-before-map@3x.png" alt="Improved final page map view" /><figcaption>Detail (Map view)</figcaption></figure>
+            <figure class="final-phone final-cover"><img src="./assets/theme-final-before.png?v=20261206-2" alt="Theme Map final page before improvement" /></figure>
+            <figure class="final-phone final-image"><img src="./assets/theme-final-image.png?v=20261206-2" alt="Improved final page image view" /><figcaption>Detail (Image view)</figcaption></figure>
+            <figure class="final-phone final-map"><img src="./assets/theme-final-map.png?v=20261206-2" alt="Improved final page map view" /><figcaption>Detail (Map view)</figcaption></figure>
             <span class="final-number final-one" tabindex="0" aria-describedby="theme-final-note-1">1</span><span class="final-number final-two" tabindex="0" aria-describedby="theme-final-note-2">2</span><span class="final-number final-three" tabindex="0" aria-describedby="theme-final-note-3">3</span>
             <div class="final-note final-note-one"><span aria-hidden="true"></span><ol><li id="theme-final-note-1">The final page repeated content users had already seen, while the Follow button was hard to notice.</li></ol></div>
             <div class="final-note final-note-two"><span aria-hidden="true"></span><ol start="2"><li id="theme-final-note-2">A creator-focused page that highlights the Follow CTA and content from the same account.</li><li id="theme-final-note-3">For existing followers, the page recommends similar content from creators they do not yet follow, helping them discover new content and accounts.</li></ol></div>
@@ -231,6 +232,136 @@
             <img src="./assets/theme-results-chart-compact.png" alt="Follow result trend chart" />
           </div>
           <p>Weekly metrics tracked over the two months before and after the release</p>
+        </section>
+
+        <span class="theme-anchor theme-creation-page-anchor" id="creation-page-anchor" aria-hidden="true"></span>
+        <section class="theme-creation-page" aria-labelledby="creation-page-title">
+          <h2 id="creation-page-title">04 Built an In-App Theme Map Creation Page</h2>
+          <p class="creation-intro">Previously, Theme Maps could only be created through an internal admin tool. In-house editors published content regularly, while requests from external businesses required the internal team to coordinate with them and publish on their behalf. I recognized that this structure made it difficult to increase content volume without expanding the editorial team. To address this, I introduced an in-app creation page that enabled users to create and publish their own Theme Maps.</p>
+
+          <h3 class="creation-structure-title">Structure of a Theme Map</h3>
+          <div class="creation-structure-copy">
+            <p>Theme Maps are built around places. Users must add at least one place, and each place requires one to five photos. Descriptions are optional.</p>
+            <p data-node-id="4223:18105">While most social media platforms structure content creation around photos, Theme Maps group multiple photos under each place.<br />I designed the creation page to make this hierarchy intuitive and help users create content easily without missing required information.</p>
+          </div>
+          <img class="creation-structure-diagram" src="./assets/theme-creation-structure-diagram.png" alt="Theme Map content hierarchy showing required and optional fields" />
+          <span class="creation-structure-divider structure-vector-376" data-node-id="4223:18245" aria-hidden="true"></span>
+          <img class="creation-structure-screens" src="./assets/theme-creation-structure-screens.png" alt="Theme Map content cover, place cover, and place detail screens" />
+          <span class="creation-structure-vector creation-structure-vector-h structure-vector-373" data-node-id="4223:18168" aria-hidden="true"></span>
+          <span class="creation-structure-vector creation-structure-vector-v structure-vector-370" data-node-id="4223:18164" aria-hidden="true"></span>
+          <span class="creation-structure-vector creation-structure-vector-v structure-vector-372" data-node-id="4223:18166" aria-hidden="true"></span>
+          <span class="creation-structure-vector creation-structure-vector-v structure-vector-375" data-node-id="4223:18170" aria-hidden="true"></span>
+          <span class="creation-structure-vector creation-structure-vector-h structure-vector-374" data-node-id="4223:18169" aria-hidden="true"></span>
+          <span class="creation-caption creation-caption-content">Content Cover</span>
+          <span class="creation-caption creation-caption-cover">Place Cover</span>
+          <span class="creation-caption creation-caption-detail">Place Detail</span>
+
+          <h3 class="creation-page-title">Theme Map Creation Page</h3>
+          <p class="creation-page-copy">Follow the same structure as published Theme Maps, clearly distinguish places from their associated images, and allow users to create and manage all content on a single page.</p>
+          <img class="creation-page-panel" src="./assets/theme-creation-page-panel.png" alt="Theme Map creation page for content covers, place covers, and place details" />
+
+          <h3 class="creation-testing-title">Usability Testing</h3>
+          <p class="creation-testing-copy">A usability test was conducted prior to the launch of the creation page. The test involved six participants: three editors with prior experience creating Theme Maps and three users who had experience creating place-curation content on other social media platforms. Refined the creation page flow, UX design, and interactions based on usability testing feedback.</p>
+          <img class="creation-testing-photos" src="./assets/theme-creation-testing-photos.png" alt="Participants testing the Theme Map creation experience" />
+
+          <span class="creation-step creation-step-one">01</span>
+          <h3 class="creation-flow-title">Redesigned Content Creation Flow</h3>
+          <div class="creation-flow-copy">
+            <p>I expected some users to create the cover first, while others might complete the place content before creating it. To support both approaches, I integrated cover and content creation into a single page.</p>
+            <p>In the initial design, users could skip the cover and start by adding places. I assumed they would notice the cover section to the left and be familiar with creating content before setting a cover, as on other social media platforms.</p>
+            <p>However, user interviews revealed confusion about the creation flow. I realized that the relationship between the cover and place content, along with the overall creation process, needed to be clearer, especially for users creating a Theme Map for the first time.</p>
+          </div>
+          <div class="creation-flow-visual" data-node-id="4223:18276" data-reveal-sequence>
+            <strong class="flow-row-label flow-row-label-before" data-node-id="4245:10625">BEFORE</strong>
+            <strong class="flow-row-label flow-row-label-after" data-node-id="4240:13385">AFTER</strong>
+
+            <div class="flow-stage-label flow-stage-before-place" data-node-id="4240:13163">Add a Place</div>
+            <div class="flow-stage-label flow-stage-before-photos" data-node-id="4240:13166">Add Photos</div>
+            <div class="flow-stage-label flow-stage-before-cover" data-node-id="4240:13168">Add a Cover</div>
+            <div class="flow-stage-label flow-stage-after-cover" data-node-id="4243:13401">Add a Cover</div>
+            <div class="flow-stage-label flow-stage-after-place" data-node-id="4243:13403">Add a Place</div>
+            <div class="flow-stage-label flow-stage-after-photos" data-node-id="4243:13405">Add Photos</div>
+
+            <div class="flow-screen" data-node-id="4240:13150" style="--x:55px;--y:143px;--w:137px;--h:297px"><img src="./assets/theme-flow-01.png" alt="Initial place search screen" /></div>
+            <div class="flow-screen" data-node-id="4240:13153" style="--x:216px;--y:143px;--w:136.154px;--h:295px"><img src="./assets/theme-flow-02.png" alt="Place search results" /></div>
+            <div class="flow-screen" data-node-id="4240:13154" style="--x:375px;--y:143px;--w:137px;--h:296px"><img src="./assets/theme-flow-03.png" alt="Empty place photo screen" /></div>
+            <div class="flow-screen" data-node-id="4240:13155" style="--x:536px;--y:143px;--w:136px;--h:295px"><img src="./assets/theme-flow-04.png" alt="Photo selection screen" /></div>
+            <div class="flow-screen" data-node-id="4240:13156" style="--x:696px;--y:143px;--w:136px;--h:295px"><img src="./assets/theme-flow-05.png" alt="Completed place photo screen" /></div>
+            <div class="flow-screen" data-node-id="4240:13157" style="--x:855px;--y:143px;--w:136.154px;--h:295px"><img src="./assets/theme-flow-06.png" alt="Empty cover screen" /></div>
+            <div class="flow-screen" data-node-id="4240:13158" style="--x:1017px;--y:143px;--w:137px;--h:297px"><img src="./assets/theme-flow-07.png" alt="Completed cover screen" /></div>
+
+            <div class="flow-screen" data-node-id="4243:13394" style="--x:55px;--y:600px;--w:137px;--h:297px"><img src="./assets/theme-flow-08.png" alt="New flow cover entry screen" /></div>
+            <div class="flow-screen" data-node-id="4243:13395" style="--x:216px;--y:600px;--w:136.154px;--h:295px"><img src="./assets/theme-flow-09.png" alt="New flow cover photo selection" /></div>
+            <div class="flow-screen flow-screen-layered" data-node-id="4243:13396" style="--x:375px;--y:600px;--w:137px;--h:296px"><img src="./assets/theme-flow-10-1.png" alt="" /><img src="./assets/theme-flow-10-2.png" alt="Completed cover in the new flow" /></div>
+            <div class="flow-screen" data-node-id="4243:13397" style="--x:536px;--y:600px;--w:136px;--h:295px"><img src="./assets/theme-flow-11.png" alt="Add a place entry screen" /></div>
+            <div class="flow-screen" data-node-id="4243:13398" style="--x:696px;--y:600px;--w:136px;--h:295px"><img src="./assets/theme-flow-12.png" alt="Place search in the new flow" /></div>
+            <div class="flow-screen" data-node-id="4243:13399" style="--x:855px;--y:600px;--w:136.154px;--h:295px"><img src="./assets/theme-flow-13.png" alt="Add place photos in the new flow" /></div>
+            <div class="flow-screen" data-node-id="4243:13400" style="--x:1017px;--y:600px;--w:137px;--h:297px"><img src="./assets/theme-flow-14.png" alt="Completed place in the new flow" /></div>
+
+            <img class="flow-vector" data-node-id="4240:13301" src="./assets/theme-flow-vector-01.svg" alt="" style="left:182px;top:181px" />
+            <img class="flow-vector" data-node-id="4240:13304" src="./assets/theme-flow-vector-02.svg" alt="" style="left:450px;top:288px" />
+            <img class="flow-vector" data-node-id="4240:13314" src="./assets/theme-flow-vector-03.svg" alt="" style="left:334px;top:192px" />
+            <img class="flow-vector" data-node-id="4240:13320" src="./assets/theme-flow-vector-04.svg" alt="" style="left:612px;top:210px" />
+            <img class="flow-vector" data-node-id="4240:13321" src="./assets/theme-flow-vector-05.svg" alt="" style="left:736px;top:184px" />
+            <img class="flow-vector" data-node-id="4240:13328" src="./assets/theme-flow-vector-06.svg" alt="" style="left:929px;top:297px" />
+            <img class="flow-vector" data-node-id="4243:13455" src="./assets/theme-flow-vector-07.svg" alt="" style="left:180px;top:867px" />
+            <img class="flow-vector" data-node-id="4243:13458" src="./assets/theme-flow-vector-08.svg" alt="" style="left:343px;top:862px" />
+            <img class="flow-vector" data-node-id="4243:13459" src="./assets/theme-flow-vector-09.svg" alt="" style="left:510px;top:757px" />
+            <img class="flow-vector" data-node-id="4243:13460" src="./assets/theme-flow-vector-10.svg" alt="" style="left:604px;top:757px" />
+            <img class="flow-vector" data-node-id="4243:13467" src="./assets/theme-flow-vector-11.svg" alt="" style="left:803px;top:660px" />
+            <img class="flow-vector" data-node-id="4243:13469" src="./assets/theme-flow-vector-12.svg" alt="" style="left:929px;top:753px" />
+
+            <p class="flow-callout flow-callout-a" data-node-id="4243:13423" style="--reveal-order:0"><span aria-hidden="true">😡 </span><strong>A.</strong> I was taken straight to the search page, so I thought I might have landed on the wrong page.</p>
+            <p class="flow-callout flow-callout-b" data-node-id="4243:13429" style="--reveal-order:1"><span aria-hidden="true">😡 </span><strong>B.</strong> Where can I add a place?</p>
+            <p class="flow-callout flow-callout-c" data-node-id="4243:13461" style="--reveal-order:2"><span aria-hidden="true">😡 </span><strong>C.</strong> I didn't realize the cover button was here.</p>
+            <p class="flow-callout flow-callout-d" data-node-id="4243:13433" style="--reveal-order:3"><span aria-hidden="true">😡 </span><strong>D.</strong> I got confused between the cover page and the place details page.</p>
+            <p class="flow-callout flow-callout-solution-ac flow-callout--left" data-node-id="4243:13470" style="--reveal-order:4"><span aria-hidden="true">💡 </span><strong>Solutions for A &amp; C</strong><br />Provide a cover directly at the entry point to help users recognize that they have entered the creation page and identify where to add the cover.</p>
+            <p class="flow-callout flow-callout-solution-d flow-callout--left" data-node-id="4243:13486" style="--reveal-order:5"><span aria-hidden="true">💡 </span><strong>Solutions for D</strong><br />Clearly differentiate the cover page from the place page through a profile image and a revised photo selection layout.</p>
+            <p class="flow-callout flow-callout-solution-b" data-node-id="4243:13474" style="--reveal-order:6"><span aria-hidden="true">💡 </span><strong>Solutions for B</strong><br />Provide a clear entry point for adding places.</p>
+            <button class="speech-bubble-toggle speech-bubble-toggle-before" data-node-id="4251:13187" type="button" aria-pressed="false">Hide Speech Bubbles</button>
+            <button class="speech-bubble-toggle speech-bubble-toggle-after" data-node-id="4251:13189" type="button" aria-pressed="false">Hide Speech Bubbles</button>
+          </div>
+
+          <span class="creation-step creation-step-two">02</span>
+          <h3 class="creation-reorder-title">Improving the Reordering Experience</h3>
+          <div class="creation-reorder-copy">
+            <p>Users were asked to complete two tasks: reordering places and reordering photos. During testing, users attempted to perform both tasks using the same interaction pattern within the central card UI.</p>
+            <p>To address this, I proposed a unified card-based interaction that supports both types of reordering. When a card is dragged within the same place, the photo order changes. When dragged to a different place, the photos are stacked into a single group, and the interaction switches to reordering places.</p>
+          </div>
+          <div class="creation-reorder-panel" data-reorder-demo data-final-node-id="4251:13190" role="img" aria-label="The center photo is dragged to the first position, reordering the remaining photos">
+            <strong class="reorder-tab reorder-tab-photos">Reordering Photos</strong>
+            <span class="reorder-tab-line" aria-hidden="true"></span>
+            <span class="reorder-tab reorder-tab-places">Reordering Places</span>
+            <img class="reorder-card reorder-card-a" data-node-id="4247:12932" src="./assets/reorder-card-a@3x.png?v=20261207-2" alt="Burger House photo" />
+            <img class="reorder-card reorder-card-b" data-node-id="4247:12935" src="./assets/reorder-card-b@3x.png" alt="Burger photo" />
+            <img class="reorder-card reorder-card-c" data-node-id="4247:12934" src="./assets/reorder-card-c@3x.png?v=20261207-2" alt="Selected burger photo being dragged" />
+            <span class="reorder-touch-cue" data-node-id="4247:12947" aria-hidden="true">
+              <img class="reorder-drag-indicator" src="./assets/reorder-drag-indicator@3x.png?v=20261207-2" alt="" />
+            </span>
+            <img class="reorder-card reorder-card-d" data-node-id="4247:12936" src="./assets/reorder-card-d@3x.png?v=20261207-2" alt="Pizza photo" />
+            <img class="reorder-card reorder-card-e" data-node-id="4247:12933" src="./assets/reorder-card-e@3x.png" alt="Pizza photo in a box" />
+            <img class="reorder-final-card reorder-final-first" data-node-id="4247:12965" src="./assets/reorder-card-final-first@3x.png?v=20261207-1" alt="Reordered Burger House photo" />
+            <img class="reorder-final-card reorder-final-second" data-node-id="4247:12968" src="./assets/reorder-card-final-second@3x.png?v=20261207-1" alt="Reordered Burger House photo in the second position" />
+          </div>
+
+          <h3 class="creation-result-title" data-node-id="4240:13172">Final Design</h3>
+          <div class="creation-result-background" aria-hidden="true"></div>
+          <video
+            class="creation-result-panel"
+            src="./assets/theme-creation-result.mp4"
+            poster="./assets/theme-creation-result-panel.png"
+            aria-label="Published Theme Map appearing in the user's profile"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+          ></video>
+          <span class="creation-result-indicator" data-node-id="4247:13060" aria-hidden="true"></span>
+          <button class="creation-result-replay" type="button" aria-label="Play video from the beginning">
+            <span class="creation-result-replay-icon" aria-hidden="true"></span>
+            <span class="creation-result-replay-label">Play from the Beginning</span>
+          </button>
         </section>
         <footer class="theme-footer"><em>Understanding people. Designing experiences. Building products.</em><a href="./index.html">Home</a></footer>
       </main>
