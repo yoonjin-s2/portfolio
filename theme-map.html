@@ -6,12 +6,12 @@
     <meta name="description" content="KakaoMap Theme Map product management case study" />
     <title>Theme Map · Yoonjin Shin</title>
     <script src="./analytics.js" defer></script>
-    <script src="./theme-map.js?v=20261207-5" defer></script>
+    <script src="./theme-map.js?v=20261207-12" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&amp;family=Inter:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,700&amp;display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./theme-map.css?v=20261207-25" />
+    <link rel="stylesheet" href="./theme-map.css?v=20261207-37" />
   </head>
   <body class="theme-map-body" id="top">
     <div class="theme-stage">
@@ -318,8 +318,14 @@
             <p class="flow-callout flow-callout-solution-ac flow-callout--left" data-node-id="4243:13470" style="--reveal-order:4"><span aria-hidden="true">💡 </span><strong>Solutions for A &amp; C</strong><br />Provide a cover directly at the entry point to help users recognize that they have entered the creation page and identify where to add the cover.</p>
             <p class="flow-callout flow-callout-solution-d flow-callout--left" data-node-id="4243:13486" style="--reveal-order:5"><span aria-hidden="true">💡 </span><strong>Solutions for D</strong><br />Clearly differentiate the cover page from the place page through a profile image and a revised photo selection layout.</p>
             <p class="flow-callout flow-callout-solution-b" data-node-id="4243:13474" style="--reveal-order:6"><span aria-hidden="true">💡 </span><strong>Solutions for B</strong><br />Provide a clear entry point for adding places.</p>
-            <button class="speech-bubble-toggle speech-bubble-toggle-before" data-node-id="4251:13187" type="button" aria-pressed="false">Hide Speech Bubbles</button>
-            <button class="speech-bubble-toggle speech-bubble-toggle-after" data-node-id="4251:13189" type="button" aria-pressed="false">Hide Speech Bubbles</button>
+            <button class="speech-bubble-toggle speech-bubble-toggle-before" type="button" aria-pressed="true" aria-label="Toggle speech bubbles">
+              <span class="speech-bubble-toggle-label" data-node-id="4271:10879">Speech Bubbles</span>
+              <span class="speech-bubble-toggle-track" data-node-id="4271:10880" aria-hidden="true"><span class="speech-bubble-toggle-knob" data-node-id="4271:10881"></span></span>
+            </button>
+            <button class="speech-bubble-toggle speech-bubble-toggle-after" type="button" aria-pressed="true" aria-label="Toggle speech bubbles">
+              <span class="speech-bubble-toggle-label" data-node-id="4251:13189">Speech Bubbles</span>
+              <span class="speech-bubble-toggle-track" data-node-id="4271:10877" aria-hidden="true"><span class="speech-bubble-toggle-knob" data-node-id="4271:10878"></span></span>
+            </button>
           </div>
 
           <span class="creation-step creation-step-two">02</span>
@@ -328,20 +334,20 @@
             <p>Users were asked to complete two tasks: reordering places and reordering photos. During testing, users attempted to perform both tasks using the same interaction pattern within the central card UI.</p>
             <p>To address this, I proposed a unified card-based interaction that supports both types of reordering. When a card is dragged within the same place, the photo order changes. When dragged to a different place, the photos are stacked into a single group, and the interaction switches to reordering places.</p>
           </div>
-          <div class="creation-reorder-panel" data-reorder-demo data-final-node-id="4251:13190" role="img" aria-label="The center photo is dragged to the first position, reordering the remaining photos">
-            <strong class="reorder-tab reorder-tab-photos">Reordering Photos</strong>
+          <div class="creation-reorder-panel" data-reorder-demo data-node-id="4247:11795" data-final-node-id="4251:13190" role="group" aria-label="The first photo is dragged to the center position and then returned to the first position">
+            <button class="reorder-tab reorder-tab-photos" data-reorder-mode="photos" type="button" aria-selected="true">Reordering Photos</button>
             <span class="reorder-tab-line" aria-hidden="true"></span>
-            <span class="reorder-tab reorder-tab-places">Reordering Places</span>
-            <img class="reorder-card reorder-card-a" data-node-id="4247:12932" src="./assets/reorder-card-a@3x.png?v=20261207-2" alt="Burger House photo" />
+            <button class="reorder-tab reorder-tab-places" data-reorder-mode="places" type="button" aria-selected="false">Reordering Places</button>
+            <img class="reorder-card reorder-card-a" data-node-id="4247:12932" src="./assets/reorder-card-a@3x.png?v=20261207-2" alt="Selected Burger House photo being dragged" />
             <img class="reorder-card reorder-card-b" data-node-id="4247:12935" src="./assets/reorder-card-b@3x.png" alt="Burger photo" />
-            <img class="reorder-card reorder-card-c" data-node-id="4247:12934" src="./assets/reorder-card-c@3x.png?v=20261207-2" alt="Selected burger photo being dragged" />
+            <img class="reorder-card reorder-card-c" data-node-id="4247:12934" src="./assets/reorder-card-c@3x.png?v=20261207-2" alt="Burger photo" />
             <span class="reorder-touch-cue" data-node-id="4247:12947" aria-hidden="true">
               <img class="reorder-drag-indicator" src="./assets/reorder-drag-indicator@3x.png?v=20261207-2" alt="" />
             </span>
             <img class="reorder-card reorder-card-d" data-node-id="4247:12936" src="./assets/reorder-card-d@3x.png?v=20261207-2" alt="Pizza photo" />
             <img class="reorder-card reorder-card-e" data-node-id="4247:12933" src="./assets/reorder-card-e@3x.png" alt="Pizza photo in a box" />
-            <img class="reorder-final-card reorder-final-first" data-node-id="4247:12965" src="./assets/reorder-card-final-first@3x.png?v=20261207-1" alt="Reordered Burger House photo" />
             <img class="reorder-final-card reorder-final-second" data-node-id="4247:12968" src="./assets/reorder-card-final-second@3x.png?v=20261207-1" alt="Reordered Burger House photo in the second position" />
+            <img class="reorder-final-card reorder-final-third" data-node-id="4247:12967" src="./assets/reorder-card-final-third@3x.png?v=20261207-2" alt="Reordered Burger House photo" />
           </div>
 
           <h3 class="creation-result-title" data-node-id="4240:13172">Final Design</h3>

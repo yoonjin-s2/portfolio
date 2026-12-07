@@ -38,8 +38,7 @@
       toggle.addEventListener("click", () => {
         const hidden = sequence.classList.toggle("speech-bubbles-hidden");
         toggles.forEach((button) => {
-          button.textContent = hidden ? "Show Speech Bubbles" : "Hide Speech Bubbles";
-          button.setAttribute("aria-pressed", String(hidden));
+          button.setAttribute("aria-pressed", String(!hidden));
         });
       });
     });
@@ -47,24 +46,54 @@
 
   const reorderDemo = document.querySelector("[data-reorder-demo]");
   if (reorderDemo) {
-    const draggedCard = reorderDemo.querySelector(".reorder-card-c");
-    const returningCard = reorderDemo.querySelector(".reorder-final-first");
+    const draggedCard = reorderDemo.querySelector(".reorder-card-a");
+    const returningCard = reorderDemo.querySelector(".reorder-card-a");
+    const secondPhotoCard = reorderDemo.querySelector(".reorder-card-b");
+    const completedSecondCard = reorderDemo.querySelector(".reorder-final-third");
+    const completedDraggedCard = reorderDemo.querySelector(".reorder-final-second");
+    const placeLeadCard = reorderDemo.querySelector(".reorder-card-a");
+    const modeButtons = reorderDemo.querySelectorAll("[data-reorder-mode]");
+    const initialDraggedSource = draggedCard?.getAttribute("src") || "";
+    const initialSecondSource = secondPhotoCard?.getAttribute("src") || "";
+    const completedDraggedSource = completedDraggedCard?.getAttribute("src") || "";
+    const completedSecondSource = completedSecondCard?.getAttribute("src") || "";
     let replayTimer = 0;
-    let isReorderVisible = !("IntersectionObserver" in window);
+    let isReorderVisible = reduceMotion || !("IntersectionObserver" in window);
+    let reorderMode = "photos";
 
     const clearReplayTimer = () => {
       window.clearTimeout(replayTimer);
       replayTimer = 0;
     };
 
-    const resetReorder = () => {
+    const showCompletedPhotoCards = () => {
+      if (draggedCard && completedDraggedSource) draggedCard.setAttribute("src", completedDraggedSource);
+      if (secondPhotoCard && completedSecondSource) secondPhotoCard.setAttribute("src", completedSecondSource);
+    };
+
+    const restoreInitialPhotoCards = () => {
+      if (draggedCard && initialDraggedSource) draggedCard.setAttribute("src", initialDraggedSource);
+      if (secondPhotoCard && initialSecondSource) secondPhotoCard.setAttribute("src", initialSecondSource);
+    };
+
+    const resetPhotoReorder = () => {
       reorderDemo.classList.remove("is-returning", "is-reorder-complete", "is-reordering");
+      restoreInitialPhotoCards();
+    };
+
+    const resetPlaceReorder = () => {
+      reorderDemo.classList.remove("is-places-running", "is-places-complete");
+    };
+
+    const resetAllReorders = () => {
+      resetPhotoReorder();
+      resetPlaceReorder();
     };
 
     const playForward = () => {
       if (!isReorderVisible) return;
       clearReplayTimer();
-      resetReorder();
+      resetAllReorders();
       void reorderDemo.offsetWidth;
       reorderDemo.classList.add("is-reordering");
     };
@@ -74,19 +103,68 @@
       reorderDemo.classList.add("is-returning");
     };
 
+    const playPlaces = () => {
+      if (!isReorderVisible) return;
+      clearReplayTimer();
+      resetAllReorders();
+      void reorderDemo.offsetWidth;
+      reorderDemo.classList.add("is-places-running");
+    };
+
+    const selectReorderMode = (mode) => {
+      reorderMode = mode;
+      clearReplayTimer();
+      resetAllReorders();
+      reorderDemo.classList.toggle("is-places-mode", mode === "places");
+      reorderDemo.setAttribute(
+        "aria-label",
+        mode === "places"
+          ? "Place photo cards merge into two groups and swap their order"
+          : "The first photo is dragged to the center position and then returned to the first position",
+      );
+      modeButtons.forEach((button) => {
+        button.setAttribute("aria-selected", String(button.dataset.reorderMode === mode));
+      });
+      if (!isReorderVisible) return;
+      if (reduceMotion) {
+        if (mode === "places") reorderDemo.classList.add("is-places-complete");
+        else {
+          showCompletedPhotoCards();
+          reorderDemo.classList.add("is-reordering", "is-reorder-complete");
+        }
+        return;
+      }
+      if (mode === "places") playPlaces();
+      else playForward();
+    };
+
+    modeButtons.forEach((button) => {
+      button.addEventListener("click", () => selectReorderMode(button.dataset.reorderMode));
+    });
+
     draggedCard?.addEventListener("animationend", (event) => {
-      if (event.animationName !== "reorder-card-c") return;
+      if (event.animationName !== "reorder-card-a") return;
+      if (reorderMode !== "photos") return;
+      showCompletedPhotoCards();
       reorderDemo.classList.add("is-reorder-complete");
       replayTimer = window.setTimeout(playReturn, 1200);
     });
 
     returningCard?.addEventListener("animationend", (event) => {
-      if (event.animationName !== "reorder-return-card-c") return;
-      resetReorder();
-      replayTimer = window.setTimeout(playForward, 800);
+      if (event.animationName !== "reorder-return-card-a") return;
+      if (reorderMode !== "photos") return;
+      selectReorderMode("places");
+    });
+
+    placeLeadCard?.addEventListener("animationend", (event) => {
+      if (event.animationName !== "reorder-place-card-a") return;
+      if (reorderMode !== "places") return;
+      reorderDemo.classList.add("is-places-complete");
+      replayTimer = window.setTimeout(() => selectReorderMode("photos"), 900);
     });
 
     if (reduceMotion) {
+      showCompletedPhotoCards();
       reorderDemo.classList.add("is-reordering");
       reorderDemo.classList.add("is-reorder-complete");
     } else if (!("IntersectionObserver" in window)) {
@@ -97,10 +175,13 @@
           isReorderVisible = entry.isIntersecting;
           clearReplayTimer();
           if (!entry.isIntersecting) {
-            resetReorder();
+            resetAllReorders();
             return;
           }
-          replayTimer = window.setTimeout(playForward, 350);
+          replayTimer = window.setTimeout(() => {
+            if (reorderMode === "places") playPlaces();
+            else playForward();
+          }, 350);
         },
         { threshold: 0.65 },
       );
